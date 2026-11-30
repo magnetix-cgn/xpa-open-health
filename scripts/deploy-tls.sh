@@ -1,6 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+domain=${1:-xpa.htki.de}
+[[ $# -le 1 ]] || { echo 'Usage: deploy-tls.sh [xpa.htki.de|xpa.eventhacker.de]' >&2; exit 64; }
+case "$domain" in
+    xpa.htki.de|xpa.eventhacker.de) ;;
+    *) echo 'Unapproved XPA hostname.' >&2; exit 64 ;;
+esac
+
 # Execute as root remotely; reuse the established, unchanged XvX TLS installer.
 root=$(git -C "$(dirname "${BASH_SOURCE[0]}")" rev-parse --show-toplevel)
 cd "$root"
@@ -12,7 +19,7 @@ release=$(git rev-parse HEAD)
 xvx_python=${XVX_PYTHON:-$root/../../xvx-venv/bin/python}
 "$xvx_python" scripts/check-release.py
 git show "$release:scripts/hosting/install-letsencrypt.sh" | ssh -o BatchMode=yes root@ai bash -s -- \
-    xpa.htki.de /var/www/xpa-open-health/public magnetix@eventhacker.de "$release"
-actual=$(curl --fail --silent --show-error --max-time 30 https://xpa.htki.de/health)
+    "$domain" /var/www/xpa-open-health/public magnetix@eventhacker.de "$release"
+actual=$(curl --fail --silent --show-error --max-time 30 "https://$domain/health")
 php -r '$h=json_decode($argv[1],true); exit(($h["service"]??null)==="xpa-open-health" && ($h["release"]??null)===$argv[2] ? 0 : 1);' "$actual" "$release"
 echo "Public XPA HTTPS and exact release verified: $release"

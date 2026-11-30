@@ -15,10 +15,14 @@ The public bootstrap routes are stateless and do not set session cookies.
 - Application: /var/www/xpa-open-health, branch main.
 - Apache DocumentRoot: /var/www/xpa-open-health/public.
 - Hostname: https://xpa.htki.de/
+- Additional hostname approved on 30 November 2026: https://xpa.eventhacker.de/
 - Release readback: https://xpa.htki.de/health
 
-Keep this application separate from the existing Eventhacker application. No
-DNS edits, database provisioning or migrations are part of this release.
+Keep this application separate from the existing Eventhacker application.
+The additional hostname uses the same dedicated DocumentRoot and its own
+Let’s Encrypt certificate. Its approved DNS A record points to the existing
+XPA server; the hosting skill records the before/after DNS evidence separately.
+No database provisioning or migrations are part of this release.
 
 ## Local validation and credential guard
 
@@ -87,7 +91,9 @@ does not change Apache, restart other services or claim public HTTPS success.
 
 ## Dedicated TLS and live verification
 
-Run bash scripts/deploy-tls.sh after the real public directory exists and the
+Run `bash scripts/deploy-tls.sh` for the original hostname or
+`bash scripts/deploy-tls.sh xpa.eventhacker.de` for the additional hostname,
+after the real public directory exists and the
 same application release is deployed. It uses the unchanged committed XvX
 hosting_hetzner installer from source release
 838a3c9d9bcd6b7949ba4e20239f6e211f47ff47, retained at

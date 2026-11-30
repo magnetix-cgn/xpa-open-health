@@ -86,11 +86,15 @@ does not change Apache, restart other services or claim public HTTPS success.
 
 ## Dedicated TLS and live verification
 
-Use the existing committed XvX hosting_hetzner deploy-letsencrypt.sh workflow
-after the real public directory exists. Review its exact pushed source release;
-do not include another task's uncommitted wrapper changes. Arguments are
-xpa.htki.de, /var/www/xpa-open-health/public, magnetix@eventhacker.de and root@ai.
-The established installer provides HTTP-01, a dedicated vhost, a production
+Run bash scripts/deploy-tls.sh after the real public directory exists and the
+same application release is deployed. It uses the unchanged committed XvX
+hosting_hetzner installer from source release
+838a3c9d9bcd6b7949ba4e20239f6e211f47ff47, retained at
+scripts/hosting/install-letsencrypt.sh. This lets XPA's exact guarded release
+own its integration without deploying another task's uncommitted XvX wrapper.
+The wrapper checks the clean, pushed application SHA and the same credential
+guard, then supplies the fixed approved domain, DocumentRoot and existing SSH
+target. The established installer provides HTTP-01, a dedicated vhost, a production
 certificate, same-host redirect, renewal reload hook and configuration rollback.
 Keep TLS certificate/key files on the host. Use verified HTTPS throughout.
 

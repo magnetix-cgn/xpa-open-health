@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Execute as root remotely; reuse the established, unchanged XvX TLS installer.
+root=$(git -C "$(dirname "${BASH_SOURCE[0]}")" rev-parse --show-toplevel)
+cd "$root"
+[[ -z "$(git status --porcelain)" && "$(git branch --show-current)" == main ]] || exit 1
+[[ "$(git remote get-url origin)" == https://github.com/magnetix-cgn/xpa-open-health.git ]] || exit 1
+git fetch origin main
+release=$(git rev-parse HEAD)
+[[ "$release" == "$(git rev-parse origin/main)" ]] || exit 1
+xvx_python=${XVX_PYTHON:-$root/../../xvx-venv/bin/python}
+"$xvx_python" scripts/check-release.py
+git show "$release:scripts/hosting/install-letsencrypt.sh" | ssh -o BatchMode=yes root@ai bash -s -- \
+    xpa.htki.de /var/www/xpa-open-health/public magnetix@eventhacker.de "$release"
+actual=$(curl --fail --silent --show-error --max-time 30 https://xpa.htki.de/health)
+php -r '$h=json_decode($argv[1],true); exit(($h["service"]??null)==="xpa-open-health" && ($h["release"]??null)===$argv[2] ? 0 : 1);' "$actual" "$release"
+echo "Public XPA HTTPS and exact release verified: $release"

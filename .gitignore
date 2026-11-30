@@ -1,0 +1,7 @@
+/.env
+/vendor/
+/bootstrap/cache/*.php
+/storage/*
+!/storage/.gitignore
+/.phpunit.cache/
+__pycache__/

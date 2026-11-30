@@ -6,6 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <title>XPA Open Health</title>
+    <meta name="description" content="{{ $english ? 'XPA Open Health: your digital patient record. Easy Access and encrypted records are in development.' : 'XPA Open Health: deine digitale Patientenakte. Easy Access und verschlüsselte Akten sind in Entwicklung.' }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="XPA Open Health">
+    <meta property="og:url" content="https://xpa.htki.de/">
+    <meta property="og:title" content="XPA Open Health · {{ $english ? 'Your health. Your records.' : 'Deine Gesundheit. Deine Akte.' }}">
+    <meta property="og:description" content="{{ $english ? 'Your choice: Easy Access or an encrypted record. Discover the XPA concept, currently in development.' : 'Deine Wahl: Easy Access oder eine verschlüsselte Akte. Entdecke das XPA-Konzept, aktuell in Entwicklung.' }}">
+    <meta property="og:image" content="https://xpa.htki.de/assets/xpa-share-3de5352797d641df.png">
+    <meta property="og:image:secure_url" content="https://xpa.htki.de/assets/xpa-share-3de5352797d641df.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="XPA Open Health with a heart, doctor and pharmacy illustration">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://xpa.htki.de/assets/xpa-share-3de5352797d641df.png">
+
     <link rel="canonical" href="https://xpa.htki.de/{{ $english ? '?lang=en' : '' }}">
     <style>
         :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0a1319; color: #eef5f6; }

@@ -1,2 +1,10 @@
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: WhatsApp
+Allow: /$
+Allow: /?lang=
+Allow: /assets/
+Disallow: /
+
 User-agent: *
 Disallow: /

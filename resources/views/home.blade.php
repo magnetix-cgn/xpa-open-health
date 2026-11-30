@@ -5,21 +5,21 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
-    <title>XPA Open Health</title>
-    <meta name="description" content="{{ $english ? 'Your data is yours. Local, on your own server, or hosted by us - you choose. XPA Open Health is in development.' : 'Deine Daten gehören dir. Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. XPA Open Health ist in Entwicklung.' }}">
+    <title>xPA Open Health</title>
+    <meta name="description" content="{{ $english ? 'Your data is yours. Local, on your own server, or hosted by us - you choose. xPA Open Health is in development.' : 'Deine Daten gehören dir. Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. xPA Open Health ist in Entwicklung.' }}">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="XPA Open Health">
+    <meta property="og:site_name" content="xPA Open Health">
     <meta property="og:url" content="https://xpa.htki.de/">
-    <meta property="og:title" content="XPA Open Health · {{ $english ? 'Your data is yours.' : 'Deine Daten gehören dir.' }}">
-    <meta property="og:description" content="{{ $english ? 'Local, on your own server, or hosted by us - you choose. XPA Open Health is in development.' : 'Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. XPA Open Health ist in Entwicklung.' }}">
-    <meta property="og:image" content="https://xpa.htki.de/assets/xpa-share-3de5352797d641df.png">
-    <meta property="og:image:secure_url" content="https://xpa.htki.de/assets/xpa-share-3de5352797d641df.png">
+    <meta property="og:title" content="xPA Open Health · {{ $english ? 'Your data is yours.' : 'Deine Daten gehören dir.' }}">
+    <meta property="og:description" content="{{ $english ? 'Local, on your own server, or hosted by us - you choose. xPA Open Health is in development.' : 'Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. xPA Open Health ist in Entwicklung.' }}">
+    <meta property="og:image" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
+    <meta property="og:image:secure_url" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="XPA Open Health with a heart, doctor and pharmacy illustration">
+    <meta property="og:image:alt" content="xPA Open Health with a heart, doctor and pharmacy illustration">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://xpa.htki.de/assets/xpa-share-3de5352797d641df.png">
+    <meta name="twitter:image" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
 
     <link rel="canonical" href="https://xpa.htki.de/{{ $english ? '?lang=en' : '' }}">
     <style>
@@ -75,7 +75,7 @@
 </head>
 <body>
 <header>
-    <div class="brand">XPA / OPEN HEALTH</div>
+    <div class="brand">xPA / OPEN HEALTH</div>
     <nav aria-label="{{ $english ? 'Language' : 'Sprache' }}">
         <a href="/?lang=de" lang="de" @if(!$english) aria-current="page" @endif>DE</a>
         <a href="/?lang=en" lang="en" @if($english) aria-current="page" @endif>EN</a>
@@ -109,18 +109,18 @@
         <p>{{ $english ? 'Your account uses your name and email address. Neither is displayed publicly. In an encrypted profile, readable medical content and your personal key are intended to stay on your device; our server stores encrypted content. Standard profiles use access-controlled server storage.' : 'Für dein Konto werden dein Name und deine E-Mail-Adresse verwendet. Beides wird nicht öffentlich angezeigt. Beim verschlüsselten Profil sollen lesbare medizinische Inhalte und dein persönlicher Schlüssel auf deinem Gerät bleiben; unser Server speichert verschlüsselte Inhalte. Standardprofile verwenden zugriffsgeschützten Serverspeicher.' }}</p>
     </section>
     <section class="architecture" aria-labelledby="architecture-heading">
-        <h2 id="architecture-heading">{{ $english ? 'How XPA is designed' : 'So ist XPA aufgebaut' }}</h2>
+        <h2 id="architecture-heading">{{ $english ? 'How xPA is designed' : 'So ist xPA aufgebaut' }}</h2>
         <p>{{ $english ? 'Our technology plan separates sign-in and permissions from record storage. Encrypted records are intended to be unlocked and searched on your own device.' : 'Unser Technikplan trennt Anmeldung und Berechtigungen von der Speicherung. Verschlüsselte Akten sollen auf deinem eigenen Gerät entsperrt und durchsucht werden.' }}</p>
         <figure class="stack-figure">
             <div class="stack-scroll" tabindex="0" role="region" aria-label="{{ $english ? 'Technology diagram, scroll horizontally on small screens' : 'Technikdiagramm, auf kleinen Bildschirmen horizontal scrollbar' }}">
-                <img src="/assets/xpa-tech-stack-{{ $language }}.svg" alt="{{ $english ? 'Planned XPA architecture: browser search and encryption, Laravel, XvX identity, MySQL skill, two profile modes and backups' : 'Geplanter XPA-Aufbau: Suche und Verschlüsselung im Browser, Laravel, XvX-Identität, MySQL-Skill, zwei Profiltypen und Backups' }}" loading="lazy">
+                <img src="/assets/xpa-tech-stack-{{ $language }}.svg" alt="{{ $english ? 'Planned xPA architecture: browser search and encryption, Laravel, XvX identity, MySQL skill, two profile modes and backups' : 'Geplanter xPA-Aufbau: Suche und Verschlüsselung im Browser, Laravel, XvX-Identität, MySQL-Skill, zwei Profiltypen und Backups' }}" loading="lazy">
             </div>
             <figcaption>{{ $english ? 'Planning view. The internal area, encrypted profiles and local search are not available yet.' : 'Planungsansicht. Der interne Bereich, verschlüsselte Profile und die lokale Suche sind noch nicht verfügbar.' }}</figcaption>
         </figure>
     </section>
 </main>
 <footer>
-    <div>XPA Open Health · {{ $english ? 'Development status' : 'Entwicklungsstand' }}</div>
+    <div>xPA Open Health · {{ $english ? 'Development status' : 'Entwicklungsstand' }}</div>
     <a href="https://htki.de/">https://htki.de/</a>
     <div>GitHub: <a href="https://github.com/magnetix-cgn/xpa-open-health" rel="noopener noreferrer">https://github.com/magnetix-cgn/xpa-open-health</a></div>
 </footer>

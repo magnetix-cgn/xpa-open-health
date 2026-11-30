@@ -1,14 +1,14 @@
-digraph XPA {
- graph [bgcolor="#0d2029", pad="0.45", nodesep="0.4", ranksep="0.65", splines=ortho, fontname="DejaVu Sans", fontcolor="#edf7f5", label="XPA OPEN HEALTH  ·  TECHNIKPLAN", labelloc=t, fontsize=25];
+digraph xPA {
+ graph [bgcolor="#0d2029", pad="0.45", nodesep="0.4", ranksep="0.65", splines=ortho, fontname="DejaVu Sans", fontcolor="#edf7f5", label="xPA OPEN HEALTH  ·  TECHNIKPLAN", labelloc=t, fontsize=25];
  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=17, margin="0.22,0.18", penwidth=1.6, fillcolor="#183642", color="#579b9d", fontcolor="#eef8f5"];
  edge [color="#8bd8ce", penwidth=1.8, arrowsize=0.7];
  subgraph cluster_browser { label="DEIN GERÄT · BROWSER"; fontsize=19; color="#438e82"; style=rounded;
- ui [label="XPA Oberfläche\nPatienten und Arztpraxis"];
+ ui [label="xPA Oberfläche\nPatienten und Arztpraxis"];
  local [label="Lokal entsperren\nJavaScript-Suche", fillcolor="#21473f",color="#83d2b5"];
  key [label="Persönlicher Schlüssel\nbleibt auf dem Gerät",fillcolor="#3d354c",color="#d7a9cd"];
  ui -> local; key -> local [style=dashed];
  }
- subgraph cluster_core { label="XPA + XVX · VORHANDENE INFRASTRUKTUR"; fontsize=19; color="#4d7697"; style=rounded;
+ subgraph cluster_core { label="xPA + XVX · VORHANDENE INFRASTRUKTUR"; fontsize=19; color="#4d7697"; style=rounded;
  app [label="Laravel\nAnmeldung · Sitzungen · API"];
  auth [label="XvX Auth Core\nIdentität · Zugriffsrechte"];
  sql [label="MySQL-Skill\nGeprüfter Datenzugriff"];

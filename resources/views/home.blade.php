@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <title>XPA Open Health</title>
-    <meta name="description" content="{{ $english ? 'XPA Open Health: your digital patient record. Easy Access and encrypted records are in development.' : 'XPA Open Health: deine digitale Patientenakte. Easy Access und verschlüsselte Akten sind in Entwicklung.' }}">
+    <meta name="description" content="{{ $english ? 'Your data is yours. Local, on your own server, or hosted by us - you choose. XPA Open Health is in development.' : 'Deine Daten gehören dir. Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. XPA Open Health ist in Entwicklung.' }}">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="XPA Open Health">
     <meta property="og:url" content="https://xpa.htki.de/">
-    <meta property="og:title" content="XPA Open Health · {{ $english ? 'Your health. Your records.' : 'Deine Gesundheit. Deine Akte.' }}">
-    <meta property="og:description" content="{{ $english ? 'Your choice: Easy Access or an encrypted record. Discover the XPA concept, currently in development.' : 'Deine Wahl: Easy Access oder eine verschlüsselte Akte. Entdecke das XPA-Konzept, aktuell in Entwicklung.' }}">
+    <meta property="og:title" content="XPA Open Health · {{ $english ? 'Your data is yours.' : 'Deine Daten gehören dir.' }}">
+    <meta property="og:description" content="{{ $english ? 'Local, on your own server, or hosted by us - you choose. XPA Open Health is in development.' : 'Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. XPA Open Health ist in Entwicklung.' }}">
     <meta property="og:image" content="https://xpa.htki.de/assets/xpa-share-3de5352797d641df.png">
     <meta property="og:image:secure_url" content="https://xpa.htki.de/assets/xpa-share-3de5352797d641df.png">
     <meta property="og:image:type" content="image/png">
@@ -84,8 +84,8 @@
 <main>
     <img class="care-illustration" src="/assets/xpa-care-{{ $language }}.svg" width="360" height="190" alt="{{ $english ? 'Silhouette with a heart, patient, doctor and pharmacy' : 'Silhouette mit Herz, Patient, Arzt und Apotheke' }}">
     <span class="badge">{{ $english ? 'In development' : 'In Entwicklung' }}</span>
-    <h1>{{ $english ? 'Your health. Your records.' : 'Deine Gesundheit. Deine Akte.' }}</h1>
-    <p class="lead">{{ $english ? 'XPA Open Health is your digital patient record for you and your doctors.' : 'XPA Open Health ist deine digitale Patientenakte für dich und deine Ärztinnen und Ärzte.' }}</p>
+    <h1>{{ $english ? 'Your data is yours.' : 'Deine Daten gehören dir.' }}</h1>
+    <p class="lead">{{ $english ? 'Local, on your own server, or hosted by us - you choose.' : 'Lokal, auf deinem eigenen Server oder bei uns – du entscheidest.' }}</p>
     <section class="notice" aria-labelledby="status-heading">
         <h2 id="status-heading">{{ $english ? 'The patient record is not yet available.' : 'Die Patientenakte ist noch nicht verfügbar.' }}</h2>
         <p>{{ $english ? 'This website is being set up. Sign-in, document uploads and access to medical records are not yet enabled.' : 'Diese Website wird eingerichtet. Anmeldung, Dokumenten-Uploads und der Zugriff auf medizinische Unterlagen sind noch nicht freigeschaltet.' }}</p>

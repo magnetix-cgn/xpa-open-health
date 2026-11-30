@@ -6,6 +6,7 @@ https://github.com/magnetix-cgn/xpa-open-health/issues/1
 This release provides the Laravel hosting bootstrap and a bilingual development
 status page. Patient records, authentication, document upload and medical access
 are unavailable. It does not complete the original patient-record application.
+The public bootstrap routes are stateless and do not set session cookies.
 
 ## Fixed destination
 

@@ -18,7 +18,8 @@ foreach ($checks as [$path, $status, $text]) {
     $response = $kernel->handle($request);
     if ($response->getStatusCode() !== $status
         || ($text !== null && !str_contains($response->getContent(), $text))
-        || $response->headers->get('X-Frame-Options') !== 'DENY') {
+        || $response->headers->get('X-Frame-Options') !== 'DENY'
+        || $response->headers->getCookies() !== []) {
         fwrite(STDERR, "Application check failed: $path\n");
         exit(1);
     }

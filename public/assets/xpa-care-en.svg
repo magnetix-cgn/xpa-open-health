@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" role="img" aria-label="Silhouette with a heart, patient, doctor and pharmacy"><title>Silhouette with a heart, patient, doctor and pharmacy</title>
+<path d="M9 156V93h21V70h29v31h27V50h33v53h23V80h31v76h28v-44h24V69h31V47h27v38h31v71h33v15H9Z" fill="#213c4b" opacity=".62"/>
+<g transform="translate(0 20)">
+        <ellipse cx="110" cy="132" rx="94" ry="9" fill="#142a33"/>
+        <circle cx="110" cy="75" r="70" fill="#10252d"/>
+        <circle cx="64" cy="57" r="19" fill="#f4c3b7"/>
+        <path d="M31 124v-14c0-20 13-32 33-32s33 12 33 32v14" fill="#d7a6ba"/>
+        <circle cx="154" cy="43" r="21" fill="#f2d0ba"/>
+        <path d="M117 124v-19c0-23 14-38 37-38s37 15 37 38v19" fill="#c8e9e2"/>
+        <path d="m141 69 13 19 13-19" fill="#5baca7"/>
+        <path d="M136 76v13c0 13 7 20 18 20s18-7 18-20V76" fill="none" stroke="#386f78" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="172" cy="91" r="6" fill="#c8e9e2" stroke="#386f78" stroke-width="3"/>
+        <path d="M110 91C81 73 81 52 94 48c8-3 13 1 16 7 3-6 8-10 16-7 13 4 13 25-16 43Z" fill="#f19aab" stroke="#ffd0d9" stroke-width="2"/>
+        <path d="M56 105c14 9 26 11 41 5m66-5c-14 9-26 11-41 5" fill="none" stroke="#f4c3b7" stroke-width="10" stroke-linecap="round"/>
+    </g>
+<path d="m228 88 55-47 55 47Z" fill="#719fa4"/><rect x="236" y="85" width="94" height="75" rx="8" fill="#c8e9e2"/>
+<rect x="273" y="104" width="20" height="56" rx="3" fill="#3b797c"/>
+<rect x="247" y="116" width="16" height="22" rx="3" fill="#71b4af"/><rect x="303" y="116" width="16" height="22" rx="3" fill="#71b4af"/>
+<circle cx="283" cy="76" r="21" fill="#173b3e"/><path d="M278 62h10v9h9v10h-9v9h-10v-9h-9V71h9Z" fill="#9ae3bd"/>
+<rect x="239" y="94" width="88" height="15" rx="4" fill="#ecfaf1"/><text x="283" y="105" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#245448">PHARMACY</text>
+<path d="M23 170h316" stroke="#426777" stroke-width="3" stroke-linecap="round"/>
+</svg>

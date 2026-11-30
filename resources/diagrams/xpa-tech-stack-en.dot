@@ -1,0 +1,29 @@
+digraph XPA {
+ graph [bgcolor="#0d2029", pad="0.45", nodesep="0.4", ranksep="0.65", splines=ortho, fontname="DejaVu Sans", fontcolor="#edf7f5", label="XPA OPEN HEALTH  ·  TECHNOLOGY PLAN", labelloc=t, fontsize=25];
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=17, margin="0.22,0.18", penwidth=1.6, fillcolor="#183642", color="#579b9d", fontcolor="#eef8f5"];
+ edge [color="#8bd8ce", penwidth=1.8, arrowsize=0.7];
+ subgraph cluster_browser { label="YOUR DEVICE · BROWSER"; fontsize=19; color="#438e82"; style=rounded;
+ ui [label="XPA interface\nPatients and doctors"];
+ local [label="Unlock locally\nJavaScript search", fillcolor="#21473f",color="#83d2b5"];
+ key [label="Personal key\nstays on your device",fillcolor="#3d354c",color="#d7a9cd"];
+ ui -> local; key -> local [style=dashed];
+ }
+ subgraph cluster_core { label="XPA + XVX · EXISTING INFRASTRUCTURE"; fontsize=19; color="#4d7697"; style=rounded;
+ app [label="Laravel\nSign-in · Sessions · API"];
+ auth [label="XvX Auth Core\nIdentity · Permissions"];
+ sql [label="MySQL skill\nControlled data access"];
+ app -> auth; app -> sql;
+ }
+ subgraph cluster_storage { label="STORAGE · TWO PROFILE MODES"; fontsize=19; color="#9d739d"; style=rounded;
+ standard [shape=cylinder,label="Standard profile\nData in MySQL",fillcolor="#303850",color="#aaa5d8"];
+ encrypted [shape=cylinder,label="Encrypted record\nServer stores ciphertext",fillcolor="#3c3045",color="#d2a0c5"];
+ backup [label="Protected backups\nVerify restoration"];
+ standard -> backup; encrypted -> backup;
+ }
+ skills [label="Specialist skills: OCR · DICOM · more\nApplicable or explicitly released content only",fontsize=16,color="#c4aa75",fillcolor="#38372d"];
+ ui -> app;
+ local -> app [style=dashed];
+ sql -> standard;
+ app -> encrypted;
+ app -> skills [style=dashed];
+}

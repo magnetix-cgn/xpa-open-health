@@ -38,4 +38,10 @@ if ($response->getStatusCode() !== 200
     exit(1);
 }
 $kernel->terminate($request, $response);
+$redirect = $kernel->handle(Request::create('https://xpa.eventhacker.de/?lang=en'));
+if ($redirect->getStatusCode() !== 308
+    || $redirect->headers->get('Location') !== 'https://xpa.htki.de/?lang=en') {
+    fwrite(STDERR, "Canonical hostname redirect failed.\n");
+    exit(1);
+}
 echo "Passed: DE, EN, unavailable login/documents, response headers and exact release health.\n";

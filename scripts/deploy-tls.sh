@@ -18,8 +18,11 @@ release=$(git rev-parse HEAD)
 [[ "$release" == "$(git rev-parse origin/main)" ]] || exit 1
 xvx_python=${XVX_PYTHON:-$root/../../xvx-venv/bin/python}
 "$xvx_python" scripts/check-release.py
+application_release=$(ssh -o BatchMode=yes root@ai 'git -C /var/www/xpa-open-health rev-parse HEAD')
+[[ "$application_release" =~ ^[a-f0-9]{40}$ ]] || exit 1
+git merge-base --is-ancestor "$application_release" "$release" || { echo 'Unknown deployed XPA release.' >&2; exit 1; }
 git show "$release:scripts/hosting/install-letsencrypt.sh" | ssh -o BatchMode=yes root@ai bash -s -- \
     "$domain" /var/www/xpa-open-health/public magnetix@eventhacker.de "$release"
 actual=$(curl --fail --silent --show-error --max-time 30 "https://$domain/health")
-php -r '$h=json_decode($argv[1],true); exit(($h["service"]??null)==="xpa-open-health" && ($h["release"]??null)===$argv[2] ? 0 : 1);' "$actual" "$release"
-echo "Public XPA HTTPS and exact release verified: $release"
+php -r '$h=json_decode($argv[1],true); exit(($h["service"]??null)==="xpa-open-health" && ($h["release"]??null)===$argv[2] ? 0 : 1);' "$actual" "$application_release"
+echo "Public XPA HTTPS and exact application release verified: $application_release (TLS workflow $release)"

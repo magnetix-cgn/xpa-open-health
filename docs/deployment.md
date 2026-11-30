@@ -106,6 +106,9 @@ certificate, same-host redirect, renewal reload hook and configuration rollback.
 Keep TLS certificate/key files on the host. Use verified HTTPS throughout.
 
 Read back /health and match the exact application SHA. Check DE and EN pages,
+The TLS wrapper reads the installed application revision and requires it to be
+an ancestor of its guarded workflow release. TLS-only changes therefore keep
+the existing application release marker while verifying that exact revision.
 strict certificate hostname/issuer/dates, same-host HTTP redirect, HTTP-01 probe,
 and absence of exposed environment/source files. A configured renewal timer is
 not evidence that a future renewal succeeded. A staging renewal rehearsal needs

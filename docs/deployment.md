@@ -105,11 +105,12 @@ target. The established installer provides HTTP-01, a dedicated vhost, a product
 certificate, same-host redirect, renewal reload hook and configuration rollback.
 Keep TLS certificate/key files on the host. Use verified HTTPS throughout.
 
-Read back /health and match the exact application SHA. Check DE and EN pages,
+Read back /health and match the exact application SHA.
 The TLS wrapper reads the installed application revision and requires it to be
 an ancestor of its guarded workflow release. TLS-only changes therefore keep
 the existing application release marker while verifying that exact revision.
-strict certificate hostname/issuer/dates, same-host HTTP redirect, HTTP-01 probe,
+Check DE and EN pages, strict certificate hostname/issuer/dates, the same-host
+HTTP redirect, HTTP-01 probe,
 and absence of exposed environment/source files. A configured renewal timer is
 not evidence that a future renewal succeeded. A staging renewal rehearsal needs
 its own whitelisted endpoint; do not bypass the whitelist.

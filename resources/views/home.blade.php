@@ -6,6 +6,12 @@
     <h1>{{ $english ? 'Your data is yours.' : 'Deine Daten gehören dir.' }}</h1>
     <p class="lead">{{ $english ? 'Local, on your own server, or hosted by us - you choose.' : 'Lokal, auf deinem eigenen Server oder bei uns – du entscheidest.' }}</p>
     <p class="choice-note">{{ $english ? 'Open “Listen to this section” below each topic for German and English audio and transcripts.' : 'Öffne unter jedem Thema „Diesen Abschnitt anhören“ für Audio und Transkripte auf Deutsch und Englisch.' }}</p>
+    <section class="project-introduction" id="about-xpa" aria-labelledby="intro-heading">
+        <h2 id="intro-heading">{{ $english ? 'Meet xPA: the patient-record concept' : 'Lerne xPA kennen: die Idee der Patientenakte' }}</h2>
+        <p>{{ $english ? 'A complete introduction: how xPA could organise your documents, which choices it should offer and what is still in development. Read the article or listen to the full German or English version.' : 'Eine zusammenhängende Vorstellung: Wie xPA deine Unterlagen ordnen könnte, welche Entscheidungen du treffen können sollst und was noch entwickelt werden muss. Lies den Artikel oder höre die vollständige deutsche oder englische Fassung.' }}</p>
+        <p><a href="{{ request()->getSchemeAndHttpHost() }}/about-xpa?lang={{ $language }}">{{ request()->getSchemeAndHttpHost() }}/about-xpa?lang={{ $language }}</a></p>
+        @include('partials.article-audio', ['audio' => config('xpa_introduction_audio'), 'audioPrefix' => 'intro-audio', 'audioHeadingId' => 'intro-listen-heading'])
+    </section>
     <section class="notice" id="status" aria-labelledby="status-heading">
         <div data-narration="status">
         <h2 id="status-heading">{{ $english ? 'The patient record is not yet available.' : 'Die Patientenakte ist noch nicht verfügbar.' }}</h2>

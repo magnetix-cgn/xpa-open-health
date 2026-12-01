@@ -64,3 +64,19 @@ release files live in `public/media/section-audio/`. The public-content check
 extracts each current rendered language and rejects stale text or media hashes,
 missing languages or players, and autoplay. Regenerate only affected tracks when
 public copy changes, using the existing TTS, Whisper and AgentUp checks above.
+
+## Complete introduction to the patient-record concept
+
+`/about-xpa?lang=de|en` presents one coherent introduction to the whole proposed
+patient record. It describes everyday organisation, operator choice, Standard
+mode and planned client-side encryption, future sharing and secondary use, and
+the verified current development boundary. Its German and English texts are in
+`config/xpa_introduction.php`, version 1.0, dated 1 December 2026.
+
+Each language has a complete reading and exact transcript. The full readings
+are also prominent at the start of the homepage, before the individual topics.
+`config/xpa_introduction_audio.php` pins their source/media hashes and public
+release paths. The shared article-audio partial supplies native manual controls,
+AI disclosure, duration, MP3 download and transcript links. The original article
+and individual section recordings remain available. Release checks cover both
+articles, the homepage introduction and all existing section sources.

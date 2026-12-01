@@ -43,26 +43,33 @@ function sectionTranscript(DOMXPath $xpath, DOMNode $container): string
 }
 
 foreach (['de', 'en'] as $language) {
-    $article = config('secondary_use.'.$language);
-    $parts = [$article['title'], $article['intro']];
-    foreach ($article['sections'] as $section) {
-        $parts[] = $section['heading'];
-        $parts[] = $section['text'];
-    }
-    $transcript = implode("\n\n", $parts)."\n";
-    $audio = $manifest[$language];
-    $media = public_path(ltrim($audio['src'], '/'));
-    $textFile = public_path(ltrim($audio['transcript'], '/'));
-    if (!is_file($media) || !is_file($textFile)
-        || hash_file('sha256', $media) !== $audio['sha256']
-        || hash('sha256', $transcript) !== $audio['source_sha256']
-        || file_get_contents($textFile) !== $transcript
-        || !str_ends_with($audio['src'], '.mp3')
-        || $audio['duration'] <= 0 || $audio['ai_generated'] !== true) {
-        throw new RuntimeException('Stale or incomplete article/audio/transcript: '.$language);
+    foreach (['secondary_use', 'xpa_introduction'] as $articleKey) {
+        $article = config($articleKey.'.'.$language);
+        $manifest = config($articleKey.'_audio');
+        if (!is_array($manifest) || array_keys($manifest) !== ['de', 'en']) {
+            throw new RuntimeException('Both introduction/article languages are required.');
+        }
+        $parts = [$article['title'], $article['intro']];
+        foreach ($article['sections'] as $section) {
+            $parts[] = $section['heading'];
+            $parts[] = $section['text'];
+        }
+        $transcript = implode("\n\n", $parts)."\n";
+        $audio = $manifest[$language];
+        $media = public_path(ltrim($audio['src'], '/'));
+        $textFile = public_path(ltrim($audio['transcript'], '/'));
+        if (!is_file($media) || !is_file($textFile)
+            || hash_file('sha256', $media) !== $audio['sha256']
+            || hash('sha256', $transcript) !== $audio['source_sha256']
+            || file_get_contents($textFile) !== $transcript
+            || !str_ends_with($audio['src'], '.mp3')
+            || $audio['duration'] <= 0 || $audio['ai_generated'] !== true) {
+            throw new RuntimeException('Stale or incomplete article/audio/transcript: '.$language);
+        }
+
     }
 
-    foreach (['/', '/secondary-use'] as $path) {
+    foreach (['/', '/secondary-use', '/about-xpa'] as $path) {
         $request = Request::create('https://xpa.htki.de'.$path.'?lang='.$language);
         $response = $kernel->handle($request);
         $html = $response->getContent();
@@ -86,7 +93,10 @@ foreach (['de', 'en'] as $language) {
                 throw new RuntimeException('Missing project destination.');
             }
         }
-        if ($path === '/secondary-use') {
+        if ($path !== '/') {
+            $articleKey = $path === '/about-xpa' ? 'xpa_introduction' : 'secondary_use';
+            $article = config($articleKey.'.'.$language);
+            $manifest = config($articleKey.'_audio');
             if (!str_contains($html, htmlspecialchars($article['intro'], ENT_QUOTES, 'UTF-8'))
                 || $xpath->query('//audio[@controls]')->length !== 2
                 || $xpath->query('//audio[@autoplay]')->length !== 0
@@ -106,9 +116,14 @@ foreach (['de', 'en'] as $language) {
         }
         if ($path === '/') {
             if ($xpath->query('//details[@data-audio-section]')->length !== count($sectionKeys)
-                || $xpath->query('//audio[@controls and @preload="none"]')->length !== 14
+                || $xpath->query('//audio[@controls and @preload="none"]')->length !== 16
                 || $xpath->query('//audio[@autoplay]')->length !== 0) {
                 throw new RuntimeException('Section players are incomplete or autoplay is enabled.');
+            }
+            foreach (config('xpa_introduction_audio') as $track) {
+                if ($xpath->query('//*[@id="about-xpa"]//audio/source[@src="'.$track['src'].'"]')->length !== 1) {
+                    throw new RuntimeException('Full introduction narration is missing from the homepage.');
+                }
             }
             foreach ($sectionKeys as $key) {
                 $container = $xpath->query('//*[@data-narration="'.$key.'"]')->item(0);
@@ -129,4 +144,4 @@ foreach (['de', 'en'] as $language) {
         $kernel->terminate($request, $response);
     }
 }
-echo "Passed: DE/EN public pages, seven bilingual section players, article controls and exact source/transcript/media hashes.\n";
+echo "Passed: DE/EN public pages, full introduction, seven bilingual section players, article controls and exact source/transcript/media hashes.\n";

@@ -1,0 +1,27 @@
+xPA: Eine Patientenakte, die dir Überblick geben soll
+
+Ein Arztbrief hier, ein Laborbericht dort, ein Foto auf dem Telefon: Gesundheitsunterlagen sind oft verstreut. xPA Open Health ist die Idee einer persönlichen digitalen Patientenakte, die diese Informationen übersichtlich zusammenbringen soll. Du sollst deine Unterlagen wiederfinden, ihren Zusammenhang verstehen und bewusst entscheiden können, wem du etwas zeigst. Die Patientenakte wird entwickelt und ist heute noch nicht nutzbar.
+
+So könnte dein Alltag mit xPA aussehen
+
+Nach einer geschützten Anmeldung würdest du deine eigene Akte öffnen. Dort könntest du Befunde und Arztbriefe ablegen, einen Praxisbesuch notieren und passende Dokumente miteinander verbinden. Eine Zeitachse soll zeigen, wann etwas passiert ist. Vor einem Termin könntest du relevante Unterlagen gezielt heraussuchen. Die Akte soll beim Ordnen helfen; sie stellt keine Diagnose und ersetzt kein ärztliches Gespräch.
+
+Du wählst, wem du den Betrieb anvertraust
+
+xPA soll unabhängig auf einem eigenen Server oder bei einem gewählten Betreiber laufen können. Jede Instanz hätte ihre eigene Datenhaltung und Verantwortung. Das Ziel ist keine zentrale Sammlung aller Patientenakten. Ein Export mit Dokumenten und verständlichen Metadaten soll einen späteren Wechsel ermöglichen. Unabhängige Installation, Import und Wiederherstellung müssen aber erst nachvollziehbar umgesetzt und getestet werden.
+
+Privat bedeutet nicht automatisch Ende-zu-Ende-verschlüsselt
+
+Für den ersten Ausbau ist eine private Standardakte geplant. Andere Konten dürfen darauf nicht zugreifen. Der Betreiber könnte die Inhalte technisch dennoch lesen; dieses Vertrauen muss ausdrücklich sein. Eine spätere Variante soll Inhalte schon auf deinem Gerät verschlüsseln, bevor sie den Server erreichen. Dafür müssen Schlüsselverwaltung, Wiederherstellung und Freigaben sorgfältig entworfen und unabhängig geprüft werden. Keine dieser Schutzvarianten ist bereits als fertige Patientenakte verfügbar.
+
+Teilen soll eine bewusste Entscheidung sein
+
+Später sollen einzelne Unterlagen gezielt für benannte Personen freigegeben werden können. Eine Anmeldung allein wäre keine Erlaubnis, fremde Akten zu lesen. Du müsstest sehen können, was du für wen und für welchen Zeitraum freigibst. Ein Widerruf soll künftigen Zugriff beenden. Bereits heruntergeladene Kopien lassen sich dadurch nicht zuverlässig zurückholen. Diese Freigabefunktionen sind geplant.
+
+Forschung und Öffentlichkeit bleiben getrennt
+
+Eine weitere Zukunftsidee ist freiwillige Sekundärnutzung. Dafür würde eine gesonderte Kopie aufbereitet; deine Originalakte bliebe privat. Forschungszugriff und öffentliche Veröffentlichung wären zwei verschiedene Entscheidungen. Vor jeder Freigabe wären eine vollständige Vorschau und eine ausdrückliche Zustimmung zur genauen Fassung nötig. Namen zu entfernen genügt nicht für Anonymität. Bleibt ein nicht vertretbares Identifizierungsrisiko, müsste die Freigabe gesperrt bleiben.
+
+Was heute da ist und was noch fehlt
+
+Heute gibt es die Projektwebsite, öffentlich einsehbaren Quellcode, eine Roadmap und einen Architekturentwurf zur Diskussion. Anmeldung, private Akten, Uploads und medizinische Freigaben sind noch nicht verfügbar. Bevor echte Gesundheitsdaten eingesetzt werden, fehlen Umsetzung, Tests, Wiederherstellungsnachweise und eine ausdrückliche Abnahme. xPA ist ein offenes Entwicklungsprojekt. Ideen, fachliche Kritik, Code und unabhängige Reviews sollen helfen, daraus eine nachvollziehbare und verlässliche Patientenakte zu machen.

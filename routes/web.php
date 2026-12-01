@@ -32,3 +32,17 @@ Route::get('/health', function () {
         'release' => config('xpa.release'),
     ]);
 });
+
+Route::get('/about-xpa', function (Request $request) {
+    $language = $request->query('lang') === 'en' ? 'en' : 'de';
+    $article = config('xpa_introduction.'.$language);
+
+    return response()->view('about-xpa', [
+        'language' => $language,
+        'article' => $article,
+        'audio' => config('xpa_introduction_audio'),
+        'pageTitle' => $article['title'].' · xPA Open Health',
+        'description' => $article['intro'],
+        'pagePath' => '/about-xpa',
+    ]);
+});

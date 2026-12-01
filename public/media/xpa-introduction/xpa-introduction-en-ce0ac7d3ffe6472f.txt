@@ -1,0 +1,27 @@
+xPA: A patient record designed to help you see the whole picture
+
+A letter from a doctor here, a laboratory report there, a photo on your phone: health documents are often scattered. xPA Open Health is a proposal for a personal digital patient record that would bring this information together. You should be able to find your documents, understand how they relate and make deliberate decisions about whom to show them to. The patient record is in development and cannot be used today.
+
+What everyday use could look like
+
+After signing in securely, you would open your own record. You could store reports and letters, add a note about a medical visit and connect related documents. A timeline would show when things happened. Before an appointment, you could find the relevant information. The record is intended to help you organise documents; it would not diagnose a condition or replace a conversation with a clinician.
+
+Choose whom you trust to operate it
+
+xPA is intended to run independently on your own server or with an operator you choose. Each instance would have its own data and responsibility. The goal is not a central collection of every patient record. An export containing documents and understandable metadata should support a later move. Independent installation, import and restoration still need to be implemented and tested reproducibly.
+
+Private does not automatically mean end-to-end encrypted
+
+The first stage proposes a private Standard record that other accounts cannot access. Its operator could still technically read its contents; that trust must be explicit. A later option would encrypt content on your device before it reaches the server. Key management, recovery and sharing need careful design and independent review. Neither protection model is already available as a finished patient-record application.
+
+Sharing should be a deliberate decision
+
+A future feature could let you share selected documents with named people. Signing in alone would not grant access to someone else’s record. You should be able to see exactly what you share, with whom and for how long. Revocation should stop future access, but cannot reliably recover copies already downloaded. These sharing features are planned.
+
+Research and public release remain separate
+
+Another future proposal is voluntary secondary use. A separate copy would be prepared while your original record stays private. Research access and public publication would be different decisions. Every release would require a complete preview and explicit consent to the exact version. Removing names does not establish anonymity. Release would have to remain blocked if an unacceptable identification risk remains.
+
+What exists today and what is still missing
+
+Today there is a project website, publicly inspectable source, a roadmap and an architecture draft for discussion. Sign-in, private records, uploads and medical sharing are unavailable. Implementation, tests, recovery evidence and explicit acceptance are still required before real health data can be used. xPA is an open development project. Ideas, expert criticism, code and independent reviews can help turn the proposal into an understandable and dependable patient record.

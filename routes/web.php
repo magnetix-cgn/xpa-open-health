@@ -33,6 +33,32 @@ Route::get('/health', function () {
     ]);
 });
 
+Route::get('/blog', function (Request $request) {
+    $language = $request->query('lang') === 'en' ? 'en' : 'de';
+
+    return response()->view('blog.index', [
+        'language' => $language,
+        'article' => config('blog.'.$language),
+        'pageTitle' => 'Blog · xPA Open Health',
+        'isArticle' => false,
+        'description' => $language === 'en' ? 'Research and context from xPA Open Health.' : 'Recherche und Einordnung von xPA Open Health.',
+        'pagePath' => '/blog',
+    ]);
+});
+
+Route::get('/blog/epa-widerspruch-zahlen', function (Request $request) {
+    $language = $request->query('lang') === 'en' ? 'en' : 'de';
+    $article = config('blog.'.$language);
+
+    return response()->view('blog.article', [
+        'language' => $language,
+        'article' => $article,
+        'pageTitle' => $article['title'].' · xPA Open Health',
+        'description' => $article['intro'],
+        'pagePath' => '/blog/epa-widerspruch-zahlen',
+    ]);
+});
+
 Route::get('/about-xpa', function (Request $request) {
     $language = $request->query('lang') === 'en' ? 'en' : 'de';
     $article = config('xpa_introduction.'.$language);

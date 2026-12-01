@@ -7,7 +7,7 @@
     <meta name="robots" content="noindex, nofollow">
     <title>{{ $pageTitle ?? 'xPA Open Health' }}</title>
     <meta name="description" content="{{ $description ?? ($english ? 'Your data is yours. Local, on your own server, or hosted by us - you choose. xPA Open Health is in development.' : 'Deine Daten gehören dir. Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. xPA Open Health ist in Entwicklung.') }}">
-    <meta property="og:type" content="{{ isset($article) ? 'article' : 'website' }}">
+    <meta property="og:type" content="{{ ($isArticle ?? isset($article)) ? 'article' : 'website' }}">
     <meta property="og:site_name" content="xPA Open Health">
     <meta property="og:url" content="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang={{ $language }}">
     <meta property="og:title" content="{{ $pageTitle ?? ('xPA Open Health · '.($english ? 'Your data is yours.' : 'Deine Daten gehören dir.')) }}">
@@ -22,11 +22,15 @@
     <meta name="twitter:image" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
 
     <link rel="canonical" href="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang={{ $language }}">
-    <link rel="stylesheet" href="/assets/xpa.css">
+    <link rel="stylesheet" href="/assets/xpa.css?v={{ config('xpa.release') }}">
 </head>
 <body>
 <header>
     <div class="brand">xPA / OPEN HEALTH</div>
+    <nav class="primary-nav" aria-label="{{ $english ? 'Main navigation' : 'Hauptnavigation' }}">
+        <a href="/?lang={{ $language }}" @if(request()->is('/')) aria-current="page" @endif>{{ $english ? 'Home' : 'Start' }}</a>
+        <a href="/blog?lang={{ $language }}" @if(request()->is('blog*')) aria-current="{{ request()->is('blog') ? 'page' : 'true' }}" @endif>Blog</a>
+    </nav>
     <nav class="language-switcher" aria-label="{{ $english ? 'Language' : 'Sprache' }}">
         <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=en" lang="en" hreflang="en" aria-label="English" @if($english) aria-current="page" @endif>EN</a>
         <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=de" lang="de" hreflang="de" aria-label="Deutsch" @if(!$english) aria-current="page" @endif>DE</a>

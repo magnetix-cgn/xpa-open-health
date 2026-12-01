@@ -40,6 +40,7 @@
 @yield('content')
 </main>
 <footer>
+    <div>Newsletter: <a href="https://xpa.htki.de/newsletter?lang={{ $language }}">https://xpa.htki.de/newsletter?lang={{ $language }}</a></div>
     <div>xPA Open Health · {{ $english ? 'Development status' : 'Entwicklungsstand' }}</div>
     <a href="https://htki.de/">https://htki.de/</a>
     <div>GitHub: <a href="https://github.com/magnetix-cgn/xpa-open-health" rel="noopener noreferrer">https://github.com/magnetix-cgn/xpa-open-health</a></div>

@@ -100,4 +100,9 @@
         <p>RFC-0001 · Draft v0.2:<br><a href="https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md">https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md</a></p>
         @include('partials.section-audio', ['audioSection' => 'rfc'])
     </section>
+    <section class="privacy" id="newsletter" aria-labelledby="newsletter-heading">
+        <h2 id="newsletter-heading">{{ $english ? 'Stay up to date with xPA' : 'Bleib mit xPA auf dem Laufenden' }}</h2>
+        <p>{{ $english ? 'Get project updates and new articles by email. Free, with email confirmation and an unsubscribe link in every newsletter.' : 'Erhalte Projektneuigkeiten und neue Artikel per E-Mail. Kostenlos, mit E-Mail-Bestätigung und Abmeldelink in jedem Newsletter.' }}</p>
+        <p><a href="https://xpa.htki.de/newsletter?lang={{ $language }}">https://xpa.htki.de/newsletter?lang={{ $language }}</a></p>
+    </section>
 @endsection

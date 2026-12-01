@@ -15,6 +15,7 @@ xvx_python=${XVX_PYTHON:-$root/../../xvx-venv/bin/python}
 COMPOSER_DISABLE_NETWORK=1 composer install --no-dev --no-scripts --no-plugins --prefer-dist --no-interaction --no-progress
 php scripts/check-app.php
 php scripts/check-public-content.php
+php scripts/check-newsletter.php
 [[ -z "$(find vendor -type l -print -quit)" ]] || { echo 'Dependency artifact must contain no symbolic links.' >&2; exit 1; }
 artifact=$(mktemp /tmp/xpa-vendor-XXXXXXXX.tar.gz)
 remote_artifact=''

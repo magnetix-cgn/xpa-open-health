@@ -1,0 +1,11 @@
+Deine Wahl
+
+Easy Access
+
+Die Standardakte: Deine medizinischen Informationen sollen zugriffsgeschützt auf unserem Server gespeichert werden. Über dein Konto verwaltest du, wer darauf zugreifen darf. Diese Option bietet keine clientseitige Verschlüsselung.
+
+Most Secure
+
+Die verschlüsselte Akte: Inhalte sollen vor dem Hochladen verschlüsselt und mit deinem persönlichen Schlüssel auf deinem Gerät geöffnet werden. Unser Server würde verschlüsselte Inhalte speichern. Die lokale Suche gehört zu diesem Konzept.
+
+Zwei Optionen in Entwicklung. „Most Secure“ bezeichnet das angestrebte Schutzmodell; Kryptografie und Umsetzung haben noch keine Sicherheitsabnahme durchlaufen.

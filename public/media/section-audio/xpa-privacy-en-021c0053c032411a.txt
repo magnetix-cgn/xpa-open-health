@@ -1,0 +1,3 @@
+Your information is private
+
+Accounts are intended to use your name and email address without displaying them publicly. In an encrypted profile, readable medical content and your personal key are intended to stay on your device; our server would store encrypted content. Standard profiles are intended to use access-controlled server storage.

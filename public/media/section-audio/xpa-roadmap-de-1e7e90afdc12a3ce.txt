@@ -1,0 +1,17 @@
+Was kann xPA heute?
+
+Verfügbar · Öffentliche Website und Dokumentation
+
+Die zweisprachige Projektwebsite, das öffentliche Repository, der RFC-Entwurf und die Review-Diskussion sind verfügbar. Die Website meldet ihre bereitgestellte Revision. Die private Patientenakte, Anmeldung und Dokumenten-Uploads sind nicht verfügbar.
+
+Was soll xPA können?
+
+In Entwicklung · Vorschlag für die erste Ausbaustufe Anmeldung, eine eigene private Akte, Zeitachse, Dokumente und Besuchseinträge auf einer vertrauenswürdigen Instanz. Kontentrennung, private Speicherung und geprüfte Wiederherstellung sind Abnahmeanforderungen.
+
+Geplant · Freie Hosting-Wahl und Portabilität Unabhängige Installation mit wählbarem Identitätsanbieter und geprüftem Export und Import. Eine funktionierende Installation auf einer zweiten Instanz muss noch nachgewiesen werden.
+
+Geplant · Spätere Ausbaustufen Clientseitige Verschlüsselung und gezielte Freigaben benötigen eigene Entwürfe und Reviews. Freiwillige Sekundärnutzung für Forschung oder Öffentlichkeit liegt außerhalb der ersten Ausbaustufe; eine Freigabefunktion ist heute nicht vorhanden.
+
+Unabhängiges Review: offen. Ein öffentliches RFC ist keine Sicherheitsabnahme, regulatorische Freigabe oder Pilotfreigabe. Für diese Funktionen ist kein Veröffentlichungstermin zugesagt.
+
+Den Vorschlag zur Sekundärnutzung auf Deutsch und Englisch lesen oder anhören:

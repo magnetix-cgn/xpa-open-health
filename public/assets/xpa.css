@@ -61,3 +61,7 @@
         .section-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 28px 0; line-height: 1.6; }
         header nav { flex-wrap: wrap; max-width: 55%; min-width: 0; font-size: .85rem; }
         header nav a { min-width: 0; }
+        .section-audio { clear: both; margin-top: 24px; padding: 18px; border: 1px solid #3a5667; border-radius: 12px; background: #142635; }
+        .section-audio summary { cursor: pointer; color: #8edbd2; font-weight: 650; line-height: 1.6; }
+        .section-audio summary:focus-visible { outline: 3px solid #8edbd2; outline-offset: 4px; }
+        .section-audio .audio-card > p:first-child { margin-top: 0; font-weight: 650; }

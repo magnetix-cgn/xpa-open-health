@@ -47,3 +47,20 @@ release only after deployment clearance. Verify the exact deployed revision,
 DE/EN pages, MP3 checksums/MIME/range responses, actual playback and transcript
 content over HTTPS. Local preview and private media staging do not mean live
 publication. Preserve RFC v0.1 and peer-review history.
+
+## Audio for individual landing-page sections
+
+Seven sections have separate German and English narration: development status,
+roadmap, Open Project, profile choices, privacy, architecture and a labelled short
+RFC overview. The overview is not a reading of the complete RFC. Each section
+has a native keyboard-accessible disclosure with both manual audio controls and
+exact text transcripts. Only one track plays at a time across the whole page.
+
+The visible `data-narration` containers define each spoken source. Player UI,
+URLs and image internals are excluded. Headings, paragraphs, list items and
+figure captions are retained in order. `config/section_audio.php` pins the same
+source/media/transcript contract as the article tracks; its intentional public
+release files live in `public/media/section-audio/`. The public-content check
+extracts each current rendered language and rejects stale text or media hashes,
+missing languages or players, and autoplay. Regenerate only affected tracks when
+public copy changes, using the existing TTS, Whisper and AgentUp checks above.

@@ -1,0 +1,3 @@
+Deine Daten sind privat
+
+Für dein Konto sollen dein Name und deine E-Mail-Adresse verwendet werden, ohne sie öffentlich anzuzeigen. Beim verschlüsselten Profil sollen lesbare medizinische Inhalte und dein persönlicher Schlüssel auf deinem Gerät bleiben; unser Server würde verschlüsselte Inhalte speichern. Standardprofile sollen zugriffsgeschützten Serverspeicher verwenden.

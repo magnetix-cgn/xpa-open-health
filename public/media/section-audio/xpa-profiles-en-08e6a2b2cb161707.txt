@@ -1,0 +1,11 @@
+Your Choice
+
+Easy Access
+
+The standard record: your medical information is intended to be stored on our server with access controls. You use your account to manage who may access it. This option does not provide client-side encryption.
+
+Most Secure
+
+The encrypted record: content is intended to be encrypted before upload and unlocked on your own device with your personal key. Our server would store encrypted content. Local search is part of this design.
+
+Two options in development. “Most Secure” names the intended protection model; its cryptographic design and implementation have not yet passed security acceptance.

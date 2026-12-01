@@ -1,0 +1,5 @@
+RFC-0001 · Short overview
+
+This is a short overview of Draft version 0.2, not a reading of the full RFC. Stage 1 proposes an invitation-only private record with sign-in, documents and visit entries on a trusted instance. Independent hosting, identity-provider choice and portability still need implementation and tests. The hosting operator can read content in Standard mode; this is not end-to-end encryption.
+
+The secondary-use proposal is outside Stage 1. It separates controlled research access from public release and requires a private derivative, complete preview, explicit version-specific consent and a defensible anonymity assessment. Unresolved identification risk must block release. The nine Stage 1 gates and six separate secondary-use gates remain open. The RFC is a review draft, not proof of implementation, security acceptance or legal compliance.

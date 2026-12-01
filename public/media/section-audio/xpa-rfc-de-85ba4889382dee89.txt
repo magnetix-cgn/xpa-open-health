@@ -1,0 +1,5 @@
+RFC-0001 · Kurzüberblick
+
+Dies ist ein Kurzüberblick zu Entwurfsversion 0.2, keine Lesung des vollständigen RFC. Die erste Ausbaustufe schlägt eine private Akte mit Anmeldung, Dokumenten und Besuchseinträgen auf einer vertrauenswürdigen Instanz für eingeladene Personen vor. Unabhängiges Hosting, freie Wahl des Identitätsanbieters und Portabilität benötigen noch Umsetzung und Tests. Im Standardmodus kann der Hosting-Betreiber Inhalte lesen; das ist keine Ende-zu-Ende-Verschlüsselung.
+
+Der Vorschlag zur Sekundärnutzung liegt außerhalb der ersten Ausbaustufe. Er trennt kontrollierten Forschungszugriff von öffentlicher Freigabe und verlangt eine private Kopie, vollständige Vorschau, ausdrückliche versionsbezogene Zustimmung und eine belastbare Anonymitätsprüfung. Ungeklärte Identifizierungsrisiken müssen die Freigabe sperren. Die neun Abnahmepunkte der ersten Ausbaustufe und sechs gesonderten Punkte zur Sekundärnutzung bleiben offen. Das RFC ist ein Review-Entwurf, kein Nachweis für Umsetzung, Sicherheitsabnahme oder Rechtskonformität.

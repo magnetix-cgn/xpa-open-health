@@ -1,0 +1,17 @@
+What can xPA do today?
+
+Available · Public hosting and documentation
+
+The bilingual project website, public source repository, RFC draft and review discussion are available. The website reports its deployed revision. The private patient record, sign-in and document uploads are not available.
+
+What should xPA be able to do?
+
+In development · Stage 1 proposal Sign-in, your own private record, a timeline, documents and visit entries on a trusted instance. Account isolation, private storage and tested recovery are acceptance requirements.
+
+Planned · Hosting choice and portability Independent installation with a configurable identity provider and a tested export/import path. A working installation on a second instance is still to be demonstrated.
+
+Planned · Later milestones Client-side encryption and scoped sharing need separate design and review. Voluntary secondary use for research or public release is outside Stage 1; it has no working release feature today.
+
+Independent review: open. A public RFC is not security approval, regulatory approval or pilot readiness. No release date is promised for these capabilities.
+
+Read or listen to the secondary-use proposal in German and English:

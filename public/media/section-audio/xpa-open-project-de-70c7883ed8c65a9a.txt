@@ -1,0 +1,5 @@
+xPA ist ein offenes Projekt
+
+xPA ist ein offenes Projekt. Eure Mitwirkung ist gefragt – mit Ideen, Feedback, fachlicher Expertise, Code, Tests und Sicherheitsreviews.
+
+Startet beim RFC oder mit einem Issue. Verwendet für lokale Tests synthetische Daten. Eine Projektlizenz ist noch nicht ausgewählt; öffentlich sichtbarer Code begründet keine Open-Source-Lizenz. Diese Einladung erlaubt keine Sicherheitstests am Live-Dienst. Für sensible Funde gilt SECURITY.md.

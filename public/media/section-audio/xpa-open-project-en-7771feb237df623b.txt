@@ -1,0 +1,5 @@
+xPA is an open project
+
+xPA is an open project. Your contributions are welcome: ideas, feedback, expertise, code, testing and security reviews.
+
+Start with the RFC or an issue. Use synthetic data for local tests. A project license has not yet been selected; public source does not establish an open-source license grant. This invitation does not authorise security testing against the live service. Follow SECURITY.md for sensitive findings.

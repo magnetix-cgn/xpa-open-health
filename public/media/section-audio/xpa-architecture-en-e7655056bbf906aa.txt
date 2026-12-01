@@ -1,0 +1,5 @@
+How xPA is designed
+
+Our technology plan separates sign-in and permissions from record storage. Encrypted records are intended to be unlocked and searched on your own device.
+
+Planning view. The internal area, encrypted profiles and local search are not available yet.

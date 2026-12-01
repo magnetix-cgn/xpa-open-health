@@ -1,0 +1,5 @@
+So ist xPA aufgebaut
+
+Unser Technikplan trennt Anmeldung und Berechtigungen von der Speicherung. Verschlüsselte Akten sollen auf deinem eigenen Gerät entsperrt und durchsucht werden.
+
+Planungsansicht. Der interne Bereich, verschlüsselte Profile und die lokale Suche sind noch nicht verfügbar.

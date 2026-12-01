@@ -38,5 +38,4 @@
         <p>{{ $english ? 'Discuss the versioned RFC and suggest synthetic tests. Please keep medical records, credentials and exploitable vulnerability details out of public comments. Follow SECURITY.md to request a private reporting channel.' : 'Diskutiert das versionierte RFC und schlagt Tests mit synthetischen Daten vor. Bitte keine medizinischen Unterlagen, Zugangsdaten oder ausnutzbaren Sicherheitsdetails öffentlich kommentieren. SECURITY.md beschreibt, wie ihr einen privaten Meldekanal anfragt.' }}</p>
         @include('partials.project-links')
     </section>
-    <script src="/assets/xpa-audio.js" defer></script>
 @endsection

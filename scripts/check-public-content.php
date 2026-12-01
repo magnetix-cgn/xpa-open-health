@@ -11,6 +11,36 @@ $manifest = config('secondary_use_audio');
 if (!is_array($manifest) || array_keys($manifest) !== ['de', 'en']) {
     throw new RuntimeException('Both narration languages are required.');
 }
+$sections = config('section_audio');
+$sectionKeys = ['status', 'roadmap', 'open-project', 'profiles', 'privacy', 'architecture', 'rfc'];
+if (!is_array($sections) || array_keys($sections) !== $sectionKeys) {
+    throw new RuntimeException('Every public section needs German and English narration.');
+}
+
+function sectionTranscript(DOMXPath $xpath, DOMNode $container): string
+{
+    $copy = $container->cloneNode(true);
+    $excluded = './/a | .//*[contains(concat(" ", normalize-space(@class), " "), " project-links ")]'
+        .' | .//*[contains(concat(" ", normalize-space(@class), " "), " stack-scroll ")]';
+    foreach ($xpath->query($excluded, $copy) as $node) {
+        $node->parentNode?->removeChild($node);
+    }
+    $lines = [];
+    foreach ($xpath->query('.//*[self::h2 or self::h3 or self::p or self::li or self::figcaption]', $copy) as $node) {
+        if ($xpath->query('ancestor::p | ancestor::li | ancestor::figcaption', $node)->length > 0) {
+            continue;
+        }
+        $parts = [];
+        foreach ($xpath->query('.//text()', $node) as $textNode) {
+            $parts[] = $textNode->textContent;
+        }
+        $text = trim(preg_replace('/\s+/u', ' ', implode(' ', $parts)));
+        if ($text !== '') {
+            $lines[] = $text;
+        }
+    }
+    return implode("\n\n", $lines)."\n";
+}
 
 foreach (['de', 'en'] as $language) {
     $article = config('secondary_use.'.$language);
@@ -74,7 +104,29 @@ foreach (['de', 'en'] as $language) {
             || !str_contains($html, $language === 'de' ? 'Was kann xPA heute?' : 'What can xPA do today?')) {
             throw new RuntimeException('Roadmap or contribution section missing.');
         }
+        if ($path === '/') {
+            if ($xpath->query('//details[@data-audio-section]')->length !== count($sectionKeys)
+                || $xpath->query('//audio[@controls and @preload="none"]')->length !== 14
+                || $xpath->query('//audio[@autoplay]')->length !== 0) {
+                throw new RuntimeException('Section players are incomplete or autoplay is enabled.');
+            }
+            foreach ($sectionKeys as $key) {
+                $container = $xpath->query('//*[@data-narration="'.$key.'"]')->item(0);
+                if (!$container || array_keys($sections[$key]) !== ['de', 'en']) {
+                    throw new RuntimeException('Section narration source/languages missing: '.$key);
+                }
+                $text = sectionTranscript($xpath, $container);
+                $track = $sections[$key][$language];
+                if (hash('sha256', $text) !== $track['source_sha256']
+                    || file_get_contents(public_path(ltrim($track['transcript'], '/'))) !== $text
+                    || hash_file('sha256', public_path(ltrim($track['src'], '/'))) !== $track['sha256']
+                    || $track['duration'] <= 0 || $track['ai_generated'] !== true
+                    || $xpath->query('//audio/source[@src="'.$track['src'].'"]')->length !== 1) {
+                    throw new RuntimeException('Stale or mismatched section narration: '.$key.' '.$language);
+                }
+            }
+        }
         $kernel->terminate($request, $response);
     }
 }
-echo "Passed: DE/EN roadmap/article, two manual audio controls, project links and exact transcript/media hashes.\n";
+echo "Passed: DE/EN public pages, seven bilingual section players, article controls and exact source/transcript/media hashes.\n";

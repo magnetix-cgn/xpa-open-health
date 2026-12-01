@@ -1,87 +1,6 @@
+@extends('layouts.public')
 @php($english = $language === 'en')
-<!doctype html>
-<html lang="{{ $language }}">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex, nofollow">
-    <title>xPA Open Health</title>
-    <meta name="description" content="{{ $english ? 'Your data is yours. Local, on your own server, or hosted by us - you choose. xPA Open Health is in development.' : 'Deine Daten gehören dir. Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. xPA Open Health ist in Entwicklung.' }}">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="xPA Open Health">
-    <meta property="og:url" content="https://xpa.htki.de/">
-    <meta property="og:title" content="xPA Open Health · {{ $english ? 'Your data is yours.' : 'Deine Daten gehören dir.' }}">
-    <meta property="og:description" content="{{ $english ? 'Local, on your own server, or hosted by us - you choose. xPA Open Health is in development.' : 'Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. xPA Open Health ist in Entwicklung.' }}">
-    <meta property="og:image" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
-    <meta property="og:image:secure_url" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="xPA Open Health with a heart, doctor and pharmacy illustration">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
-
-    <link rel="canonical" href="https://xpa.htki.de/{{ $english ? '?lang=en' : '' }}">
-    <style>
-        :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0a1319; color: #eef5f6; }
-        * { box-sizing: border-box; }
-        body { margin: 0; }
-        header, main, footer { width: min(960px, calc(100% - 40px)); margin: auto; }
-        header { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 28px 0; border-bottom: 1px solid #2c404a; }
-        .brand { font-weight: 750; letter-spacing: .12em; }
-        nav { display: flex; gap: 16px; }
-        a { color: #8edbd2; overflow-wrap: anywhere; }
-        a:focus-visible { outline: 3px solid #8edbd2; outline-offset: 5px; }
-        main { padding: 72px 0 88px; }
-        .care-illustration { display: block; width: 180px; max-width: 48vw; height: auto; margin: 0 0 28px; }
-        .badge { display: inline-block; border: 1px solid #695c36; border-radius: 24px; padding: 6px 14px; color: #f5db98; font-size: .9rem; }
-        h1 { font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1.08; letter-spacing: -.04em; margin: 28px 0 20px; }
-        .lead { font-size: clamp(1.15rem, 3vw, 1.5rem); max-width: 38rem; color: #b9cbd3; line-height: 1.6; }
-        .notice { margin-top: 40px; max-width: 44rem; padding: 24px; border-left: 3px solid #8edbd2; background: #14242d; line-height: 1.7; }
-        .notice h2 { margin-top: 0; font-size: 1.1rem; }
-        .notice p { margin-bottom: 0; }
-        .architecture { margin-top: 52px; padding-top: 28px; border-top: 1px solid #2c404a; }
-        .architecture h2 { font-size: 1.45rem; }
-        .architecture p { color: #b9cbd3; line-height: 1.7; }
-        .privacy { margin-top: 32px; padding: 24px; border: 1px solid #36554f; border-radius: 16px; background: #102820; line-height: 1.7; }
-        .privacy h2 { margin-top: 0; font-size: 1.2rem; }
-        .privacy p { margin-bottom: 0; }
-        .stack-figure { margin: 24px 0 0; padding: 12px; border: 1px solid #2c404a; border-radius: 18px; background: #0d2029; }
-        .stack-scroll { overflow-x: auto; }
-        .stack-scroll img { display: block; width: 100%; min-width: 640px; height: auto; }
-        figcaption { margin-top: 16px; padding: 0 8px 8px; color: #b9cbd3; font-size: .95rem; line-height: 1.6; }
-        footer { padding: 24px 0; border-top: 1px solid #2c404a; color: #95aab5; font-size: .9rem; line-height: 1.8; }
-        @media (max-width: 480px) { main { padding: 48px 0 64px; } header { align-items: flex-start; } }
-
-        :root { background: #111b29; color: #f0f5ff; }
-        .brand { letter-spacing: .08em; }
-        main { padding-top: 46px; }
-        .care-illustration { float: right; width: 360px; max-width: 42%; margin: 20px 0 24px 32px; }
-        h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); max-width: 650px; }
-        .lead { max-width: 640px; }
-        .notice { clear: both; max-width: none; border: 1px solid #334b60; border-radius: 16px; background: #19293a; }
-        .privacy { background: #15352e; border-color: #3f7664; }
-        .badge { border-color: #677584; color: #d1dfec; background: #233447; }
-        .architecture { clear: both; }
-        .profile-choice { clear: both; margin-top: 40px; }
-        .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-        .choice-card { padding: 28px; border: 1px solid #3a5667; border-radius: 18px; background: #172b3a; line-height: 1.7; }
-        .choice-card.secure { background: #15352e; border-color: #4b8c76; }
-        .choice-card h3 { margin: 0 0 8px; font-size: 1.55rem; }
-        .choice-card p { margin: 0; color: #c5d8df; }
-        .choice-note { color: #a8c1c8; font-size: .95rem; line-height: 1.6; }
-        @media(max-width:650px) { .care-illustration { float: none; max-width: 100%; width: 290px; margin: 0 0 24px; } .choice-grid { grid-template-columns: 1fr; } }
-    </style>
-</head>
-<body>
-<header>
-    <div class="brand">xPA / OPEN HEALTH</div>
-    <nav aria-label="{{ $english ? 'Language' : 'Sprache' }}">
-        <a href="/?lang=de" lang="de" @if(!$english) aria-current="page" @endif>DE</a>
-        <a href="/?lang=en" lang="en" @if($english) aria-current="page" @endif>EN</a>
-    </nav>
-</header>
-<main>
+@section('content')
     <img class="care-illustration" src="/assets/xpa-care-{{ $language }}.svg" width="360" height="190" alt="{{ $english ? 'Silhouette with a heart, patient, doctor and pharmacy' : 'Silhouette mit Herz, Patient, Arzt und Apotheke' }}">
     <span class="badge">{{ $english ? 'In development' : 'In Entwicklung' }}</span>
     <h1>{{ $english ? 'Your data is yours.' : 'Deine Daten gehören dir.' }}</h1>
@@ -89,6 +8,29 @@
     <section class="notice" aria-labelledby="status-heading">
         <h2 id="status-heading">{{ $english ? 'The patient record is not yet available.' : 'Die Patientenakte ist noch nicht verfügbar.' }}</h2>
         <p>{{ $english ? 'This website is being set up. Sign-in, document uploads and access to medical records are not yet enabled.' : 'Diese Website wird eingerichtet. Anmeldung, Dokumenten-Uploads und der Zugriff auf medizinische Unterlagen sind noch nicht freigeschaltet.' }}</p>
+    </section>
+    <nav class="section-nav" aria-label="{{ $english ? 'On this page' : 'Auf dieser Seite' }}">
+        <a href="https://xpa.htki.de/?lang={{ $language }}#roadmap">https://xpa.htki.de/?lang={{ $language }}#roadmap</a>
+        <a href="https://xpa.htki.de/?lang={{ $language }}#open-project">https://xpa.htki.de/?lang={{ $language }}#open-project</a>
+    </nav>
+    <section class="roadmap" id="roadmap" aria-labelledby="today-heading">
+        <h2 id="today-heading">{{ $english ? 'What can xPA do today?' : 'Was kann xPA heute?' }}</h2>
+        <p class="status-label">{{ $english ? 'Available · Public hosting and documentation' : 'Verfügbar · Öffentliche Website und Dokumentation' }}</p>
+        <p>{{ $english ? 'The bilingual project website, public source repository, RFC draft and review discussion are available. The website reports its deployed revision. The private patient record, sign-in and document uploads are not available.' : 'Die zweisprachige Projektwebsite, das öffentliche Repository, der RFC-Entwurf und die Review-Diskussion sind verfügbar. Die Website meldet ihre bereitgestellte Revision. Die private Patientenakte, Anmeldung und Dokumenten-Uploads sind nicht verfügbar.' }}</p>
+        <h2>{{ $english ? 'What should xPA be able to do?' : 'Was soll xPA können?' }}</h2>
+        <ul>
+            <li><span class="status-label">{{ $english ? 'In development · Stage 1 proposal' : 'In Entwicklung · Vorschlag für die erste Ausbaustufe' }}</span>{{ $english ? 'Sign-in, your own private record, a timeline, documents and visit entries on a trusted instance. Account isolation, private storage and tested recovery are acceptance requirements.' : 'Anmeldung, eine eigene private Akte, Zeitachse, Dokumente und Besuchseinträge auf einer vertrauenswürdigen Instanz. Kontentrennung, private Speicherung und geprüfte Wiederherstellung sind Abnahmeanforderungen.' }}</li>
+            <li><span class="status-label">{{ $english ? 'Planned · Hosting choice and portability' : 'Geplant · Freie Hosting-Wahl und Portabilität' }}</span>{{ $english ? 'Independent installation with a configurable identity provider and a tested export/import path. A working installation on a second instance is still to be demonstrated.' : 'Unabhängige Installation mit wählbarem Identitätsanbieter und geprüftem Export und Import. Eine funktionierende Installation auf einer zweiten Instanz muss noch nachgewiesen werden.' }}</li>
+            <li><span class="status-label">{{ $english ? 'Planned · Later milestones' : 'Geplant · Spätere Ausbaustufen' }}</span>{{ $english ? 'Client-side encryption and scoped sharing need separate design and review. Voluntary secondary use for research or public release is outside Stage 1; it has no working release feature today.' : 'Clientseitige Verschlüsselung und gezielte Freigaben benötigen eigene Entwürfe und Reviews. Freiwillige Sekundärnutzung für Forschung oder Öffentlichkeit liegt außerhalb der ersten Ausbaustufe; eine Freigabefunktion ist heute nicht vorhanden.' }}</li>
+        </ul>
+        <p><strong>{{ $english ? 'Independent review: open.' : 'Unabhängiges Review: offen.' }}</strong> {{ $english ? 'A public RFC is not security approval, regulatory approval or pilot readiness. No release date is promised for these capabilities.' : 'Ein öffentliches RFC ist keine Sicherheitsabnahme, regulatorische Freigabe oder Pilotfreigabe. Für diese Funktionen ist kein Veröffentlichungstermin zugesagt.' }}</p>
+        <p>{{ $english ? 'Read or listen to the secondary-use proposal in German and English:' : 'Den Vorschlag zur Sekundärnutzung auf Deutsch und Englisch lesen oder anhören:' }}<br><a href="https://xpa.htki.de/secondary-use?lang={{ $language }}">https://xpa.htki.de/secondary-use?lang={{ $language }}</a></p>
+    </section>
+    <section class="open-project" id="open-project" aria-labelledby="open-heading">
+        <h2 id="open-heading">{{ $english ? 'xPA is an open project' : 'xPA ist ein offenes Projekt' }}</h2>
+        <p class="lead">{{ $english ? 'xPA is an open project. Your contributions are welcome: ideas, feedback, expertise, code, testing and security reviews.' : 'xPA ist ein offenes Projekt. Eure Mitwirkung ist gefragt – mit Ideen, Feedback, fachlicher Expertise, Code, Tests und Sicherheitsreviews.' }}</p>
+        <p>{{ $english ? 'Start with the RFC or an issue. Use synthetic data for local tests. A project license has not yet been selected; public source does not establish an open-source license grant. This invitation does not authorise security testing against the live service. Follow SECURITY.md for sensitive findings.' : 'Startet beim RFC oder mit einem Issue. Verwendet für lokale Tests synthetische Daten. Eine Projektlizenz ist noch nicht ausgewählt; öffentlich sichtbarer Code begründet keine Open-Source-Lizenz. Diese Einladung erlaubt keine Sicherheitstests am Live-Dienst. Für sensible Funde gilt SECURITY.md.' }}</p>
+        @include('partials.project-links')
     </section>
     <section class="profile-choice" aria-labelledby="choice-heading">
         <h2 id="choice-heading">{{ $english ? 'Your Choice' : 'Deine Wahl' }}</h2>
@@ -106,7 +48,7 @@
     </section>
     <section class="privacy" aria-labelledby="privacy-heading">
         <h2 id="privacy-heading">{{ $english ? 'Your information is private' : 'Deine Daten sind privat' }}</h2>
-        <p>{{ $english ? 'Your account uses your name and email address. Neither is displayed publicly. In an encrypted profile, readable medical content and your personal key are intended to stay on your device; our server stores encrypted content. Standard profiles use access-controlled server storage.' : 'Für dein Konto werden dein Name und deine E-Mail-Adresse verwendet. Beides wird nicht öffentlich angezeigt. Beim verschlüsselten Profil sollen lesbare medizinische Inhalte und dein persönlicher Schlüssel auf deinem Gerät bleiben; unser Server speichert verschlüsselte Inhalte. Standardprofile verwenden zugriffsgeschützten Serverspeicher.' }}</p>
+        <p>{{ $english ? 'Accounts are intended to use your name and email address without displaying them publicly. In an encrypted profile, readable medical content and your personal key are intended to stay on your device; our server would store encrypted content. Standard profiles are intended to use access-controlled server storage.' : 'Für dein Konto sollen dein Name und deine E-Mail-Adresse verwendet werden, ohne sie öffentlich anzuzeigen. Beim verschlüsselten Profil sollen lesbare medizinische Inhalte und dein persönlicher Schlüssel auf deinem Gerät bleiben; unser Server würde verschlüsselte Inhalte speichern. Standardprofile sollen zugriffsgeschützten Serverspeicher verwenden.' }}</p>
     </section>
     <section class="architecture" aria-labelledby="architecture-heading">
         <h2 id="architecture-heading">{{ $english ? 'How xPA is designed' : 'So ist xPA aufgebaut' }}</h2>
@@ -118,13 +60,4 @@
             <figcaption>{{ $english ? 'Planning view. The internal area, encrypted profiles and local search are not available yet.' : 'Planungsansicht. Der interne Bereich, verschlüsselte Profile und die lokale Suche sind noch nicht verfügbar.' }}</figcaption>
         </figure>
     </section>
-</main>
-<footer>
-    <div>xPA Open Health · {{ $english ? 'Development status' : 'Entwicklungsstand' }}</div>
-    <a href="https://htki.de/">https://htki.de/</a>
-    <div>GitHub: <a href="https://github.com/magnetix-cgn/xpa-open-health" rel="noopener noreferrer">https://github.com/magnetix-cgn/xpa-open-health</a></div>
-    <div>{{ $english ? 'RFC Draft v0.1 · Review open' : 'RFC-Entwurf v0.1 · Review offen' }}: <a href="https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md" rel="noopener noreferrer">https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md</a></div>
-    <div>{{ $english ? 'Comments' : 'Kommentare' }}: <a href="https://github.com/magnetix-cgn/xpa-open-health/issues/7" rel="noopener noreferrer">https://github.com/magnetix-cgn/xpa-open-health/issues/7</a></div>
-</footer>
-</body>
-</html>
+@endsection

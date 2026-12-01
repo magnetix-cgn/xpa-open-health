@@ -1,0 +1,15 @@
+Secondary use: You decide what you share
+
+xPA is intended to let you voluntarily contribute medical reports to research or make them publicly available. Select a report and create a separate copy prepared for anonymisation. Text, images and metadata are checked and cleaned of identifying information. A complete preview lets you choose which content and images to share. Only after explicit confirmation and a successful anonymity assessment is the copy released for the chosen purpose. Your original record remains private and unchanged. Copies of publicly distributed data cannot reliably be recalled. This feature is planned.
+
+Research and public release are separate decisions
+
+For a research project, access is intended to be limited to named recipients and a defined purpose. Public release is a different decision that requires explicit confirmation. Research consent does not permit automatic publication. New versions or different purposes require new authorisation. Revocation can stop future access, but cannot reliably recover copies already downloaded or publicly distributed.
+
+Removing a name does not establish anonymity
+
+Rare diseases, precise dates or combinations of reports can identify people. Image content, faces, PDF layers, DICOM and EXIF metadata, and information about third parties also need review. The preview should show the exact text, every page, image and attachment, with the option to exclude individual items. Pseudonymisation is not anonymisation. Your confirmation alone does not prove anonymity. Release must remain blocked if an unacceptable identification risk remains.
+
+A proposal for discussion
+
+Secondary use is outside Stage 1. The private patient record is also unavailable today. This concept is neither an implemented feature nor security or legal approval. Medical content should not be sent to external AI services by default. Your ideas, expert criticism and independent reviews can help resolve open questions before implementation.

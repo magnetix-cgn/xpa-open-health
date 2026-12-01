@@ -1,0 +1,63 @@
+        :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0a1319; color: #eef5f6; }
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        header, main, footer { width: min(960px, calc(100% - 40px)); margin: auto; }
+        header { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 28px 0; border-bottom: 1px solid #2c404a; }
+        .brand { font-weight: 750; letter-spacing: .12em; }
+        nav { display: flex; gap: 16px; }
+        a { color: #8edbd2; overflow-wrap: anywhere; }
+        a:focus-visible { outline: 3px solid #8edbd2; outline-offset: 5px; }
+        main { padding: 72px 0 88px; }
+        .care-illustration { display: block; width: 180px; max-width: 48vw; height: auto; margin: 0 0 28px; }
+        .badge { display: inline-block; border: 1px solid #695c36; border-radius: 24px; padding: 6px 14px; color: #f5db98; font-size: .9rem; }
+        h1 { font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1.08; letter-spacing: -.04em; margin: 28px 0 20px; }
+        .lead { font-size: clamp(1.15rem, 3vw, 1.5rem); max-width: 38rem; color: #b9cbd3; line-height: 1.6; }
+        .notice { margin-top: 40px; max-width: 44rem; padding: 24px; border-left: 3px solid #8edbd2; background: #14242d; line-height: 1.7; }
+        .notice h2 { margin-top: 0; font-size: 1.1rem; }
+        .notice p { margin-bottom: 0; }
+        .architecture { margin-top: 52px; padding-top: 28px; border-top: 1px solid #2c404a; }
+        .architecture h2 { font-size: 1.45rem; }
+        .architecture p { color: #b9cbd3; line-height: 1.7; }
+        .privacy { margin-top: 32px; padding: 24px; border: 1px solid #36554f; border-radius: 16px; background: #102820; line-height: 1.7; }
+        .privacy h2 { margin-top: 0; font-size: 1.2rem; }
+        .privacy p { margin-bottom: 0; }
+        .stack-figure { margin: 24px 0 0; padding: 12px; border: 1px solid #2c404a; border-radius: 18px; background: #0d2029; }
+        .stack-scroll { overflow-x: auto; }
+        .stack-scroll img { display: block; width: 100%; min-width: 640px; height: auto; }
+        figcaption { margin-top: 16px; padding: 0 8px 8px; color: #b9cbd3; font-size: .95rem; line-height: 1.6; }
+        footer { padding: 24px 0; border-top: 1px solid #2c404a; color: #95aab5; font-size: .9rem; line-height: 1.8; }
+        @media (max-width: 480px) { main { padding: 48px 0 64px; } header { align-items: flex-start; } }
+
+        :root { background: #111b29; color: #f0f5ff; }
+        .brand { letter-spacing: .08em; }
+        main { padding-top: 46px; }
+        .care-illustration { float: right; width: 360px; max-width: 42%; margin: 20px 0 24px 32px; }
+        h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); max-width: 650px; }
+        .lead { max-width: 640px; }
+        .notice { clear: both; max-width: none; border: 1px solid #334b60; border-radius: 16px; background: #19293a; }
+        .privacy { background: #15352e; border-color: #3f7664; }
+        .badge { border-color: #677584; color: #d1dfec; background: #233447; }
+        .architecture { clear: both; }
+        .profile-choice { clear: both; margin-top: 40px; }
+        .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .choice-card { padding: 28px; border: 1px solid #3a5667; border-radius: 18px; background: #172b3a; line-height: 1.7; }
+        .choice-card.secure { background: #15352e; border-color: #4b8c76; }
+        .choice-card h3 { margin: 0 0 8px; font-size: 1.55rem; }
+        .choice-card p { margin: 0; color: #c5d8df; }
+        .choice-note { color: #a8c1c8; font-size: .95rem; line-height: 1.6; }
+        @media(max-width:650px) { .care-illustration { float: none; max-width: 100%; width: 290px; margin: 0 0 24px; } .choice-grid { grid-template-columns: 1fr; } }
+
+        section[id], article[id] { scroll-margin-top: 24px; }
+        .roadmap, .open-project, .audio-section { clear: both; margin-top: 48px; padding-top: 28px; border-top: 1px solid #334b60; line-height: 1.7; }
+        .roadmap ul, .project-links { padding-left: 22px; }
+        .roadmap li, .project-links li { margin: 12px 0; }
+        .status-label { display: block; color: #a9d8cd; font-weight: 650; }
+        .article-section { max-width: 760px; margin-top: 32px; font-size: 1.08rem; line-height: 1.8; }
+        .article-section h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); line-height: 1.4; }
+        .audio-card { margin: 0; padding: 22px; min-width: 0; border: 1px solid #3a5667; border-radius: 16px; background: #172b3a; }
+        .audio-card figcaption { margin: 0 0 16px; padding: 0; font-weight: 700; }
+        .audio-card p { font-size: .9rem; }
+        audio { display: block; width: 100%; max-width: 100%; }
+        .section-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 28px 0; line-height: 1.6; }
+        header nav { flex-wrap: wrap; max-width: 55%; min-width: 0; font-size: .85rem; }
+        header nav a { min-width: 0; }

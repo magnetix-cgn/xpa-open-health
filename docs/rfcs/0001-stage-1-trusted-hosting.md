@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | Status | **Draft for peer review; not accepted** |
-| Version | **0.1** |
+| Version | **0.2** |
 | Created / updated | 1 December 2026 |
 | Project | xPA Open Health |
 | Review and comments | https://github.com/magnetix-cgn/xpa-open-health/issues/7 |
@@ -252,6 +252,106 @@ and timeline, verify recovery and independent installation, then consider a
 small pilot. Real-data use requires a separate explicit operational decision.
 Encryption, delegated sharing and TI integration remain separate milestones.
 
+### 9.1 Future proposal: patient-controlled secondary use (outside Stage 1)
+
+**Design only. Not implemented, accepted or available for real records.** This
+revision does not extend Stage 1 or relax gates G1-G9. It records a separate
+future capability for review under implementation/documentation task:
+https://github.com/magnetix-cgn/xpa-open-health/issues/8
+
+A person may eventually choose to prepare a separate, sanitised derivative of
+a report for a defined research purpose or for public release. The original
+record stays private and unchanged. Private is the default for originals,
+derivatives, previews and interrupted jobs. No automatic, inferred, bundled or
+preselected consent is allowed. No record-processing code or patient-data test
+fixture is introduced by this documentation and public-website revision.
+
+#### Separate destinations and decisions
+
+Research access must identify the approved recipient/project, purpose, exact
+material version, duration and permitted use. Require authenticated named
+recipients, least privilege, time-bounded grants, access auditing and controls
+against onward disclosure. A research grant is not public-release consent and
+does not authorise a new purpose, recipient or derivative. Research material
+that remains identifiable must not be relabelled anonymous or handled as public
+content. The legal and operational basis remains an unresolved prerequisite.
+
+Public release is a separate explicit decision with a stronger disclosure
+boundary. Explain that downloaded or redistributed copies may be impossible to
+recall. Revoking a research grant stops future authorised access within a stated,
+tested bound; it cannot erase previously obtained copies or completed analyses.
+Removing a public URL does not withdraw mirrors, caches or downloads. Document
+recipient retention/deletion obligations and their enforcement limits before
+asking for consent. Never promise universal revocation.
+
+#### Preparation, full preview and version-specific authorisation
+
+Proposed states are private original -> private derivative -> risk review ->
+private full preview -> explicit authorisation -> release to the chosen
+destination. Failure, uncertainty, timeout or scanner outage stays private.
+
+Generate the derivative without editing or exposing the original. Inventory
+all text, pages, images, attachments, embedded objects and metadata. Remove or
+transform identifying material; exclude unsupported content rather than treat
+an incomplete extraction as safe. Let the person inspect the exact rendered
+pages, text, every image and attachment, including retained metadata, and exclude
+individual items. Apply the same assessment to thumbnails and alternate formats.
+
+Bind authorisation to a digest of the final byte-level payload and manifest,
+recipient/purpose, destination and assessment revision. Any content, attachment,
+metadata, recipient or purpose change invalidates prior consent and requires a
+new preview and authorisation. Release only the reviewed immutable version;
+reject stale jobs, concurrent edits and attempts to substitute an original.
+Patient confirmation is necessary, but is not evidence that anonymisation has
+succeeded. The system needs an independent, documented risk decision as well.
+
+#### Residual identification risk: fail closed
+
+Pseudonymisation is not anonymity. Review direct identifiers and linkage risks:
+rare conditions, contextual or exact dates, location, clinician and third-party
+identifiers, combinations across reports and externally available information.
+Inspect DICOM headers, EXIF, PDF metadata and hidden/OCR layers, forms, comments,
+attachments, burned-in annotations, facial features and other identifying image
+content. Redacting visible text while retaining an underlying layer is a failure.
+
+Define a reviewable risk-assessment method, qualified review responsibility and
+acceptable residual-risk criteria before implementation; this draft selects no
+automatic numeric threshold or guaranteed anonymisation technique. If residual
+risk cannot be acceptably resolved, block release or remove the affected item.
+Missing tools, incomplete parsing, ambiguous consent or unsupported formats
+must never imply approval. No external AI processing of patient records occurs
+by default; a future integration needs its own explicit data-flow decision.
+
+#### Private audit and separate future acceptance
+
+Keep owner, reviewer, recipient, consent, assessment, digest and revocation
+history in protected audit storage. Do not copy patient identifiers, original
+filenames, clinical details or private linkage keys into public URLs, release
+manifests, repository history or public logs. Review the derivative's own
+manifest for identification risks. Define retention and key handling explicitly.
+
+All future gates below remain open. Use synthetic fixtures only:
+
+- [ ] SU1: A qualified review defines anonymity/risk criteria and separately
+  approves research-purpose and public-release processing; no compliance claim.
+- [ ] SU2: Detect or safely reject synthetic hidden PDF layers/attachments,
+  DICOM/EXIF identifiers, burned-in text, faces, rare/contextual linkage and
+  third-party details; scanner/parser outages fail closed.
+- [ ] SU3: Full preview and item exclusion cover exact released pages, text,
+  images and attachments; stale or changed payloads invalidate authorisation.
+- [ ] SU4: Default-private, per-release consent, destination separation, expiry,
+  concurrency and unauthorised download tests pass for two isolated accounts.
+- [ ] SU5: Verify research-recipient controls, audit privacy, revocation bounds
+  and honest public-withdrawal limits without creating public identity links.
+- [ ] SU6: Complete separate implementation/security/operational review and
+  deployment acceptance before any real-data release. Publishing this proposal
+  or narrating it does not satisfy those gates.
+
+Reviewers: who can assess residual risk, how is its decision evidenced, which
+material must be excluded, and what recipient controls are enforceable? Keep
+these questions open rather than equating a successful automated scan or a
+patient click with anonymity.
+
 ## 10. How to comment and review safely
 
 Ordinary architecture comments belong in:
@@ -262,7 +362,7 @@ a documentation PR. A GitHub account is required to submit comments through
 these interfaces. Include:
 
 ```text
-RFC: 0001, Draft v0.1
+RFC: 0001, Draft v0.2
 Section / question ID:
 Implementation commit (or: design only):
 Observation and impact:
@@ -300,3 +400,8 @@ https://github.com/gematik/ePA-Basic
 | Version | Date | Change |
 | --- | --- | --- |
 | 0.1 | 1 December 2026 | Initial public design-review draft; pinned bootstrap baseline, open gates and no security approval |
+
+| 0.2 | 1 December 2026 | Added section 9.1: future secondary use, separate research/public decisions, immutable consent, complete preview, residual-risk failure boundaries and open SU1-SU6 gates; Stage 1 and G1-G9 unchanged |
+
+Frozen prior draft v0.1, retained for version-specific review:
+https://github.com/magnetix-cgn/xpa-open-health/blob/432c0473975d59f75e7fb7d00ee59b89286cb998/docs/rfcs/0001-stage-1-trusted-hosting.md

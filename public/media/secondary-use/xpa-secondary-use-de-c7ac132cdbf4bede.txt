@@ -1,0 +1,15 @@
+Sekundärnutzung: Du entscheidest, was du teilst
+
+xPA soll es dir ermöglichen, medizinische Berichte freiwillig für die Forschung oder die Allgemeinheit bereitzustellen. Du wählst einen Bericht aus und erstellst eine getrennte, zur Anonymisierung aufbereitete Kopie. Texte, Bilder und Metadaten werden auf identifizierende Merkmale geprüft und bereinigt. In einer vollständigen Vorschau entscheidest du, welche Inhalte und Bilder du freigeben möchtest. Erst nach ausdrücklicher Bestätigung und bestandener Anonymitätsprüfung wird die Kopie für den gewählten Zweck freigegeben. Deine Originalakte bleibt privat und unverändert. Bei öffentlichen Daten können bereits verbreitete Kopien nicht vollständig zurückgerufen werden. Diese Funktion ist geplant.
+
+Forschung und Öffentlichkeit sind zwei getrennte Entscheidungen
+
+Für ein Forschungsvorhaben soll der Zugriff auf benannte Empfänger und einen festgelegten Zweck begrenzt werden. Eine öffentliche Freigabe ist eine andere, ausdrücklich zu bestätigende Entscheidung. Eine Forschungsfreigabe erlaubt keine automatische Veröffentlichung. Neue Versionen oder andere Zwecke benötigen eine erneute Freigabe. Ein Widerruf kann künftigen Zugriff stoppen, bereits heruntergeladene oder öffentlich verbreitete Kopien aber nicht zuverlässig zurückholen.
+
+Ein Name weniger bedeutet noch keine Anonymität
+
+Seltene Erkrankungen, genaue Daten oder die Kombination mehrerer Berichte können Menschen erkennbar machen. Auch Bildinhalte, Gesichter, PDF-Ebenen, DICOM- und EXIF-Metadaten sowie Angaben über Dritte müssen geprüft werden. Die Vorschau soll den genauen Text, alle Seiten, Bilder und Anhänge zeigen; einzelne Inhalte sollen ausgeschlossen werden können. Pseudonymisierung ist keine Anonymisierung. Deine Bestätigung allein beweist keine Anonymität. Bleibt ein nicht vertretbares Identifizierungsrisiko, wird die Freigabe gesperrt.
+
+Ein Vorschlag zur Diskussion
+
+Sekundärnutzung gehört nicht zur ersten Ausbaustufe. Auch die private Patientenakte ist heute noch nicht verfügbar. Dieses Konzept ist weder eine umgesetzte Funktion noch eine Sicherheits- oder Rechtsfreigabe. Medizinische Inhalte sollen standardmäßig nicht an externe KI-Dienste übertragen werden. Eure Ideen, fachliche Kritik und unabhängigen Reviews helfen, die offenen Fragen vor einer Umsetzung zu klären.

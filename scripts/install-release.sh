@@ -56,6 +56,7 @@ chown -R root:www-data bootstrap/cache
 find bootstrap/cache -type f -exec chmod 0640 {} +
 runuser -u www-data -- php artisan view:cache --no-ansi
 runuser -u www-data -- php scripts/check-app.php "$release"
+runuser -u www-data -- php scripts/check-public-content.php
 [[ -z "$(git status --porcelain)" ]] || { echo 'Unexpected source changes after release.' >&2; exit 1; }
 status=application-verified
 echo "XPA application verified: $release"

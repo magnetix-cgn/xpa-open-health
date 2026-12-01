@@ -60,7 +60,7 @@ return [
                 'The 74.5 million denominator comes from the historical presentation, not a population total verified here for December 2026. In particular, an adult survey result cannot simply be applied to an insured population that includes children. This arithmetic illustrates scale; it does not establish an actual opt-out total or a statistical confidence interval.',
             ]],
             ['title' => 'What the video research can contribute', 'paragraphs' => [
-                'In his presentation “Digitalisierung in der Medizin 2026 – elektronische Patientenakte (ePA) für alle? SOS”, Stefan Streit estimates 4 to 8.8 million objections at approximately 06:32–09:27. He combines different figures and extrapolates a short-term decline in the number of records over many months. The speaker explicitly describes the extrapolation as speculative.',
+                'In his presentation “Digitisation in Medicine 2026 – Electronic Patient Records for Everyone? SOS” (title translated from German), Stefan Streit estimates 4 to 8.8 million objections at approximately 06:32–09:27. He combines different figures and extrapolates a short-term decline in the number of records over many months. The speaker explicitly describes the extrapolation as speculative.',
                 'This historical estimate is not an independently confirmed national count. A decline in provisioned records cannot establish the number or causes of objections without additional evidence. We do not present this range as a current national statistic.',
             ]],
             ['title' => 'What these figures support', 'paragraphs' => [

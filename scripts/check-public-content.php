@@ -145,3 +145,4 @@ foreach (['de', 'en'] as $language) {
     }
 }
 echo "Passed: DE/EN public pages, full introduction, seven bilingual section players, article controls and exact source/transcript/media hashes.\n";
+require __DIR__.'/check-blog-audio.php';

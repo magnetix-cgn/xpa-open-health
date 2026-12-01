@@ -1,0 +1,5 @@
+Where does “7 to 8 million” come from?
+
+The figure in our short summary is an illustrative calculation: assuming 74.5 million people with statutory health insurance, 9 percent equals 6.705 million and 11 percent equals 8.195 million. Rounded, that is approximately 7 to 8 million.
+
+The 74.5 million denominator comes from the historical presentation, not a population total verified here for December 2026. In particular, an adult survey result cannot simply be applied to an insured population that includes children. This arithmetic illustrates scale; it does not establish an actual opt-out total or a statistical confidence interval.

@@ -1,0 +1,61 @@
+ePA objections: what the surveys tell us about opting out
+
+How many people have objected to Germany’s electronic patient record? Three surveys provide context, but none establishes an exact national opt-out count.
+
+Selected surveys from 2026 report 9 percent in February, 11 percent in July and 8 percent in findings published in November. These are self-reported survey results, not an administrative national count or a comparable time series.
+
+Three survey findings from 2026
+
+February 2026 · forsa for consumer organisations, reported by Tagesschau on 18 February
+
+9 %
+
+Respondents had objected to the ePA or deleted it. The report also gives 18 percent actively managing their record and 71 percent not actively using it.
+
+July 2026 · SBK/YouGov, published on 15 July
+
+11 %
+
+Respondents reported an objection. Online fieldwork on 10–13 July among 2,170 adults, including 1,950 people with statutory health insurance; quotas and weighting were applied.
+
+November 2026 · Bitkom, published on 18 November
+
+8 %
+
+Respondents had objected to the ePA. Telephone survey of 1,132 people in Germany aged 16 and over in calendar weeks 35–39. The press release does not separately specify the denominator for the ePA question.
+
+Objecting does not necessarily mean leaving after joining
+
+Some people objected before an ePA was created; they need never have used a record. Others had an existing record deleted. Calling all of them people who have “already left again” combines different events. We therefore distinguish objections and deletions.
+
+An automatically created record is also not evidence of intentional registration or active use. The SBK survey reports 50 percent who had not objected but were not actively using the ePA. Lack of active use is not an objection.
+
+Where does “7 to 8 million” come from?
+
+The figure in our short summary is an illustrative calculation: assuming 74.5 million people with statutory health insurance, 9 percent equals 6.705 million and 11 percent equals 8.195 million. Rounded, that is approximately 7 to 8 million.
+
+The 74.5 million denominator comes from the historical presentation, not a population total verified here for December 2026. In particular, an adult survey result cannot simply be applied to an insured population that includes children. This arithmetic illustrates scale; it does not establish an actual opt-out total or a statistical confidence interval.
+
+What the video research can contribute
+
+In his presentation “Digitisation in Medicine 2026 – Electronic Patient Records for Everyone? SOS” (title translated from German), Stefan Streit estimates 4 to 8.8 million objections at approximately 06:32–09:27. He combines different figures and extrapolates a short-term decline in the number of records over many months. The speaker explicitly describes the extrapolation as speculative.
+
+This historical estimate is not an independently confirmed national count. A decline in provisioned records cannot establish the number or causes of objections without additional evidence. We do not present this range as a current national statistic.
+
+What these figures support
+
+The surveys shown here report objections ranging from 8 to 11 percent. The newly included Bitkom release adds context to our earlier short summary of 9 and 11 percent. Differences in age groups, samples, questions and fieldwork dates limit comparison. These figures cannot establish an increase or decrease. They are selected sources, not a complete review of every survey.
+
+This research did not establish a verified current national administrative count. The findings also do not establish that the ePA has generally failed or that respondents want xPA. Voluntary participation, understandable access rules and practical usefulness are development priorities for xPA. The private xPA patient record remains unavailable.
+
+Sources and method
+
+Research checked on 1 December 2026. Survey findings, journalistic summaries and historical statements in the presentation are identified separately. Objections to research data transfers are not added to general ePA objections.
+
+Tagesschau, 18 February 2026: report on the forsa survey for consumer organisations.
+
+SBK, 15 July 2026: original press release with findings and survey method, published through Presseportal.
+
+Bitkom, 18 November 2026: original press release with ePA findings and survey method.
+
+Stefan Streit, GPN24, 6 June 2026: recording; figures and extrapolation from approximately 06:32.

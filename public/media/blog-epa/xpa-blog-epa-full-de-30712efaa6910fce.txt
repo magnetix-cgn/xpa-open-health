@@ -1,0 +1,61 @@
+ePA-Widerspruch: Was die Umfragen über Abmeldungen zeigen
+
+Wie viele Menschen haben der elektronischen Patientenakte widersprochen? Drei Befragungen liefern eine Größenordnung – und zeigen, warum daraus keine genaue bundesweite Abmeldezahl entsteht.
+
+Ausgewählte Befragungen aus 2026 nennen 9 Prozent im Februar, 11 Prozent im Juli und 8 Prozent in einer im November veröffentlichten Erhebung. Die Werte beruhen auf Selbstauskünften. Sie sind keine amtliche Gesamtzählung und keine vergleichbare Zeitreihe.
+
+Drei Befragungsergebnisse aus 2026
+
+Februar 2026 · Forsa für die Verbraucherzentralen, berichtet von der Tagesschau am 18. Februar
+
+9 %
+
+Befragte haben der ePA widersprochen oder sie gelöscht. Der Bericht nennt außerdem 18 Prozent aktive Verwaltung und 71 Prozent ohne aktive Nutzung.
+
+Juli 2026 · SBK/YouGov, veröffentlicht am 15. Juli
+
+11 %
+
+Befragte geben an, der ePA widersprochen zu haben. Online-Erhebung vom 10. bis 13. Juli unter 2.170 Erwachsenen, darunter 1.950 gesetzlich Versicherte; quotiert und gewichtet.
+
+November 2026 · Bitkom, veröffentlicht am 18. November
+
+8 %
+
+Befragte haben der ePA widersprochen. Telefonische Erhebung unter 1.132 Personen in Deutschland ab 16 Jahren in den Kalenderwochen 35 bis 39. Der genaue Nenner der ePA-Teilfrage wird in der Pressemitteilung nicht separat ausgewiesen.
+
+Widerspruch ist nicht immer ein späterer Austritt
+
+Wer bereits der Anlage einer ePA widersprochen hat, muss zuvor keine Akte genutzt haben. Andere Menschen lassen eine bestehende Akte löschen. Die Formulierung „schon wieder ausgetreten“ vermischt diese unterschiedlichen Fälle. Wir sprechen deshalb von Widerspruch beziehungsweise Löschung.
+
+Eine automatisch angelegte Akte ist außerdem kein Beleg für eine bewusste Anmeldung oder aktive Nutzung. Die SBK-Befragung nennt 50 Prozent, die nicht widersprochen haben, ihre ePA aber bislang nicht aktiv nutzen. Auch daraus lässt sich kein Widerspruch ableiten.
+
+Wie kommen die „7 bis 8 Millionen“ zustande?
+
+Die Größenordnung aus unserer Kurzfassung ist eine illustrative Umrechnung: Bei angenommenen 74,5 Millionen gesetzlich Versicherten ergeben 9 Prozent rechnerisch 6,705 Millionen und 11 Prozent 8,195 Millionen. Gerundet sind das etwa 7 bis 8 Millionen.
+
+Die 74,5 Millionen sind die historische Bezugszahl aus dem ausgewerteten Vortrag, kein hier geprüfter Versichertenstand für Dezember 2026. Vor allem darf ein Befragungsergebnis unter Erwachsenen nicht ungeprüft auf eine Versichertenpopulation einschließlich Kindern übertragen werden. Die Rechnung zeigt die Größenordnung eines Prozentsatzes; sie belegt keine tatsächliche Zahl abgemeldeter Personen und kein statistisches Vertrauensintervall.
+
+Was die Video-Recherche beitragen kann
+
+Im Vortrag „Digitalisierung in der Medizin 2026 – elektronische Patientenakte (ePA) für alle? SOS“ schätzt Stefan Streit zwischen etwa Minute 06:32 und 09:27 eine Größenordnung von 4 bis 8,8 Millionen Widersprüchen. Dabei kombiniert er unterschiedliche Angaben und schreibt einen kurzfristigen Rückgang der Aktenzahl über viele Monate fort. Der Sprecher bezeichnet diese Hochrechnung selbst als spekulativ.
+
+Diese historische Schätzung ist keine unabhängig bestätigte Gesamtzählung. Aus weniger bereitgestellten Akten lassen sich ohne weitere Daten weder die Zahl der Widersprüche noch deren Ursachen bestimmen. Wir verwenden die Spanne daher nicht als aktuelle nationale Statistik.
+
+Was sich aus den Zahlen ableiten lässt
+
+In den hier dargestellten Befragungen bewegt sich der selbst berichtete Widerspruch zwischen 8 und 11 Prozent. Die neu hinzugekommene Bitkom-Veröffentlichung ergänzt unsere frühere Kurzfassung mit 9 und 11 Prozent. Unterschiedliche Altersgruppen, Stichproben, Frageformulierungen und Erhebungszeitpunkte begrenzen den Vergleich. Daraus lässt sich weder ein Anstieg noch ein Rückgang sicher ableiten. Es handelt sich um ausgewählte Quellen, nicht um eine vollständige Übersicht aller Erhebungen.
+
+Eine verifizierte bundesweite Verwaltungszählung mit aktuellem Stichtag wurde durch diese Recherche nicht festgestellt. Auch lässt sich daraus weder ein generelles Scheitern der ePA noch eine Nachfrage nach xPA ableiten. Für xPA sind freiwillige Teilnahme, verständliche Zugriffsregeln und praktischer Nutzen wichtige Entwicklungsziele. Die private xPA-Patientenakte ist weiterhin nicht verfügbar.
+
+Quellen und Methodik
+
+Recherche geprüft am 1. Dezember 2026. Befragungsergebnisse, journalistische Zusammenfassung und historische Vortragsaussagen werden getrennt ausgewiesen. Widersprüche gegen eine Forschungsdatenübermittlung werden nicht zu allgemeinen ePA-Widersprüchen addiert.
+
+Tagesschau, 18. Februar 2026: Zusammenfassung der Forsa-Befragung für die Verbraucherzentralen.
+
+SBK, 15. Juli 2026: Original-Pressemitteilung mit Ergebnis und Erhebungsmethode, über Presseportal veröffentlicht.
+
+Bitkom, 18. November 2026: Original-Presseinformation; ePA-Ergebnis und Methodik der Befragung.
+
+Stefan Streit, GPN24, 6. Juni 2026: Aufzeichnung; Zahlen und Hochrechnung ab etwa Minute 06:32.

@@ -58,6 +58,8 @@
         .audio-card figcaption { margin: 0 0 16px; padding: 0; font-weight: 700; }
         .audio-card p { font-size: .9rem; }
         audio { display: block; width: 100%; max-width: 100%; }
+        .whatsapp-share { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; max-width: 100%; padding: 10px 16px; border: 1px solid #65cba2; border-radius: 10px; background: #15352e; color: #b6f5d6; font-weight: 650; line-height: 1.5; text-decoration: none; }
+        .whatsapp-share:hover { background: #204c3e; text-decoration: underline; }
         .section-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 28px 0; line-height: 1.6; }
         header nav { flex-wrap: wrap; max-width: 55%; min-width: 0; font-size: .85rem; }
         header nav a { min-width: 0; }

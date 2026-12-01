@@ -11,6 +11,7 @@
                     <source src="{{ $track['src'] }}" type="audio/mpeg">
                     {{ $trackLanguage === 'de' ? 'Dein Browser unterstützt keine Audiowiedergabe.' : 'Your browser does not support audio playback.' }}
                 </audio>
+                @include('partials.audio-share', ['shareSource' => $track['src'], 'shareLanguage' => $trackLanguage])
                 <p>{{ $trackLanguage === 'de' ? 'Texttranskript' : 'Text transcript' }}:<br><a href="{{ request()->getSchemeAndHttpHost() }}{{ $track['transcript'] }}">{{ request()->getSchemeAndHttpHost() }}{{ $track['transcript'] }}</a></p>
             </div>
         @endforeach

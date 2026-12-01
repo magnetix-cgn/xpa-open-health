@@ -9,6 +9,7 @@
                         <source src="{{ $audio[$audioLanguage]['src'] }}" type="audio/mpeg">
                         {{ $audioLanguage === 'de' ? 'Dein Browser unterstützt keine Audiowiedergabe.' : 'Your browser does not support audio playback.' }}
                     </audio>
+                    @include('partials.audio-share', ['shareSource' => $audio[$audioLanguage]['src'], 'shareLanguage' => $audioLanguage])
                     <p>{{ $audioLanguage === 'de' ? 'Audio als MP3' : 'Audio as MP3' }}:<br><a href="{{ request()->getSchemeAndHttpHost() }}{{ $audio[$audioLanguage]['src'] }}" download>{{ request()->getSchemeAndHttpHost() }}{{ $audio[$audioLanguage]['src'] }}</a></p>
                     <p>{{ $audioLanguage === 'de' ? 'Vollständiges Texttranskript' : 'Full text transcript' }}:<br><a href="{{ request()->getSchemeAndHttpHost() }}{{ $audio[$audioLanguage]['transcript'] }}">{{ request()->getSchemeAndHttpHost() }}{{ $audio[$audioLanguage]['transcript'] }}</a></p>
                 </figure>

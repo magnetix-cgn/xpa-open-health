@@ -27,9 +27,9 @@
 <body>
 <header>
     <div class="brand">xPA / OPEN HEALTH</div>
-    <nav aria-label="{{ $english ? 'Language' : 'Sprache' }}">
-        <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=de" lang="de" @if(!$english) aria-current="page" @endif>{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=de</a>
-        <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=en" lang="en" @if($english) aria-current="page" @endif>{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=en</a>
+    <nav class="language-switcher" aria-label="{{ $english ? 'Language' : 'Sprache' }}">
+        <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=en" lang="en" hreflang="en" aria-label="English" @if($english) aria-current="page" @endif>EN</a>
+        <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=de" lang="de" hreflang="de" aria-label="Deutsch" @if(!$english) aria-current="page" @endif>DE</a>
     </nav>
 </header>
 <main>

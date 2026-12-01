@@ -100,6 +100,13 @@
         <p>RFC-0001 · Draft v0.2:<br><a href="https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md">https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md</a></p>
         @include('partials.section-audio', ['audioSection' => 'rfc'])
     </section>
+    <section class="notice" id="further-information" aria-labelledby="further-information-heading">
+        <h2 id="further-information-heading">{{ $english ? 'More information and interesting resources' : 'Weitere Infos und interessante Sachen' }}</h2>
+        <p class="status-label"><svg width="36" height="25" viewBox="0 0 36 25" aria-hidden="true" focusable="false"><rect width="36" height="25" rx="6" fill="#ff0033"/><path d="M14 6.5 26 12.5 14 18.5Z" fill="#fff"/></svg> YouTube · Stefan Streit</p>
+        <h3 lang="de">Digitalisierung in der Medizin 2026 – elektronische Patientenakte (ePA) für alle? SOS</h3>
+        <p>{{ $english ? 'Stefan Streit’s German-language GPN24 talk on the electronic patient record: background, questions and discussion of digitisation in medicine.' : 'Stefan Streits Vortrag auf der GPN24 zur elektronischen Patientenakte: Hintergründe, Fragen und Diskussionsstoff zur Digitalisierung in der Medizin.' }}</p>
+        <p><a href="https://www.youtube.com/watch?v=KsqrB0FTqQ4">https://www.youtube.com/watch?v=KsqrB0FTqQ4</a></p>
+    </section>
     <section class="privacy" id="newsletter" aria-labelledby="newsletter-heading">
         <h2 id="newsletter-heading">{{ $english ? 'Stay up to date with xPA' : 'Bleib mit xPA auf dem Laufenden' }}</h2>
         <p>{{ $english ? 'Get project updates and new articles by email. Free, with email confirmation and an unsubscribe link in every newsletter.' : 'Erhalte Projektneuigkeiten und neue Artikel per E-Mail. Kostenlos, mit E-Mail-Bestätigung und Abmeldelink in jedem Newsletter.' }}</p>

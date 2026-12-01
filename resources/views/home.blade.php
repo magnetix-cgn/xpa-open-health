@@ -19,6 +19,11 @@
         </div>
         @include('partials.section-audio', ['audioSection' => 'status'])
     </section>
+    <section class="notice" id="epa-objection" aria-labelledby="epa-objection-heading">
+        <h2 id="epa-objection-heading">{{ $english ? 'Prepare an ePA objection' : 'Einen ePA-Widerspruch vorbereiten' }}</h2>
+        <p>{{ $english ? 'The external website widerspruch-epa.de provides objection generators in German:' : 'Die externe Website widerspruch-epa.de bietet Widerspruchs-Generatoren auf Deutsch an:' }}</p>
+        <p><a href="https://widerspruch-epa.de/widerspruchs-generator/">https://widerspruch-epa.de/widerspruchs-generator/</a></p>
+    </section>
     <nav class="section-nav" aria-label="{{ $english ? 'On this page' : 'Auf dieser Seite' }}">
         <a href="{{ request()->getSchemeAndHttpHost() }}/?lang={{ $language }}#roadmap">{{ request()->getSchemeAndHttpHost() }}/?lang={{ $language }}#roadmap</a>
         <a href="{{ request()->getSchemeAndHttpHost() }}/?lang={{ $language }}#open-project">{{ request()->getSchemeAndHttpHost() }}/?lang={{ $language }}#open-project</a>

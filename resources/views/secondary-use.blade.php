@@ -1,7 +1,7 @@
 @extends('layouts.public')
 @php($english = $language === 'en')
 @section('content')
-    <a href="https://xpa.htki.de/{{ $english ? '?lang=en' : '?lang=de' }}">https://xpa.htki.de/{{ $english ? '?lang=en' : '?lang=de' }}</a>
+    <a href="{{ request()->getSchemeAndHttpHost() }}/{{ $english ? '?lang=en' : '?lang=de' }}">{{ request()->getSchemeAndHttpHost() }}/{{ $english ? '?lang=en' : '?lang=de' }}</a>
     <article aria-labelledby="article-heading">
         <p class="badge">{{ $english ? 'Planned · Outside Stage 1' : 'Geplant · Außerhalb der ersten Ausbaustufe' }}</p>
         <div data-article-text>
@@ -27,8 +27,8 @@
                         <source src="{{ $audio[$audioLanguage]['src'] }}" type="audio/mpeg">
                         {{ $audioLanguage === 'de' ? 'Dein Browser unterstützt keine Audiowiedergabe.' : 'Your browser does not support audio playback.' }}
                     </audio>
-                    <p>{{ $audioLanguage === 'de' ? 'Audio als MP3' : 'Audio as MP3' }}:<br><a href="https://xpa.htki.de{{ $audio[$audioLanguage]['src'] }}" download>https://xpa.htki.de{{ $audio[$audioLanguage]['src'] }}</a></p>
-                    <p>{{ $audioLanguage === 'de' ? 'Vollständiges Texttranskript' : 'Full text transcript' }}:<br><a href="https://xpa.htki.de{{ $audio[$audioLanguage]['transcript'] }}">https://xpa.htki.de{{ $audio[$audioLanguage]['transcript'] }}</a></p>
+                    <p>{{ $audioLanguage === 'de' ? 'Audio als MP3' : 'Audio as MP3' }}:<br><a href="{{ request()->getSchemeAndHttpHost() }}{{ $audio[$audioLanguage]['src'] }}" download>{{ request()->getSchemeAndHttpHost() }}{{ $audio[$audioLanguage]['src'] }}</a></p>
+                    <p>{{ $audioLanguage === 'de' ? 'Vollständiges Texttranskript' : 'Full text transcript' }}:<br><a href="{{ request()->getSchemeAndHttpHost() }}{{ $audio[$audioLanguage]['transcript'] }}">{{ request()->getSchemeAndHttpHost() }}{{ $audio[$audioLanguage]['transcript'] }}</a></p>
                 </figure>
             @endforeach
         </div>

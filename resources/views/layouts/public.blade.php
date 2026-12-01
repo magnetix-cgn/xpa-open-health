@@ -28,8 +28,8 @@
 <header>
     <div class="brand">xPA / OPEN HEALTH</div>
     <nav aria-label="{{ $english ? 'Language' : 'Sprache' }}">
-        <a href="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang=de" lang="de" @if(!$english) aria-current="page" @endif>https://xpa.htki.de{{ $pagePath ?? '/' }}?lang=de</a>
-        <a href="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang=en" lang="en" @if($english) aria-current="page" @endif>https://xpa.htki.de{{ $pagePath ?? '/' }}?lang=en</a>
+        <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=de" lang="de" @if(!$english) aria-current="page" @endif>{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=de</a>
+        <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=en" lang="en" @if($english) aria-current="page" @endif>{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=en</a>
     </nav>
 </header>
 <main>

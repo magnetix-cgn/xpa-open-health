@@ -10,8 +10,8 @@
         <p>{{ $english ? 'This website is being set up. Sign-in, document uploads and access to medical records are not yet enabled.' : 'Diese Website wird eingerichtet. Anmeldung, Dokumenten-Uploads und der Zugriff auf medizinische Unterlagen sind noch nicht freigeschaltet.' }}</p>
     </section>
     <nav class="section-nav" aria-label="{{ $english ? 'On this page' : 'Auf dieser Seite' }}">
-        <a href="https://xpa.htki.de/?lang={{ $language }}#roadmap">https://xpa.htki.de/?lang={{ $language }}#roadmap</a>
-        <a href="https://xpa.htki.de/?lang={{ $language }}#open-project">https://xpa.htki.de/?lang={{ $language }}#open-project</a>
+        <a href="{{ request()->getSchemeAndHttpHost() }}/?lang={{ $language }}#roadmap">{{ request()->getSchemeAndHttpHost() }}/?lang={{ $language }}#roadmap</a>
+        <a href="{{ request()->getSchemeAndHttpHost() }}/?lang={{ $language }}#open-project">{{ request()->getSchemeAndHttpHost() }}/?lang={{ $language }}#open-project</a>
     </nav>
     <section class="roadmap" id="roadmap" aria-labelledby="today-heading">
         <h2 id="today-heading">{{ $english ? 'What can xPA do today?' : 'Was kann xPA heute?' }}</h2>
@@ -24,7 +24,7 @@
             <li><span class="status-label">{{ $english ? 'Planned · Later milestones' : 'Geplant · Spätere Ausbaustufen' }}</span>{{ $english ? 'Client-side encryption and scoped sharing need separate design and review. Voluntary secondary use for research or public release is outside Stage 1; it has no working release feature today.' : 'Clientseitige Verschlüsselung und gezielte Freigaben benötigen eigene Entwürfe und Reviews. Freiwillige Sekundärnutzung für Forschung oder Öffentlichkeit liegt außerhalb der ersten Ausbaustufe; eine Freigabefunktion ist heute nicht vorhanden.' }}</li>
         </ul>
         <p><strong>{{ $english ? 'Independent review: open.' : 'Unabhängiges Review: offen.' }}</strong> {{ $english ? 'A public RFC is not security approval, regulatory approval or pilot readiness. No release date is promised for these capabilities.' : 'Ein öffentliches RFC ist keine Sicherheitsabnahme, regulatorische Freigabe oder Pilotfreigabe. Für diese Funktionen ist kein Veröffentlichungstermin zugesagt.' }}</p>
-        <p>{{ $english ? 'Read or listen to the secondary-use proposal in German and English:' : 'Den Vorschlag zur Sekundärnutzung auf Deutsch und Englisch lesen oder anhören:' }}<br><a href="https://xpa.htki.de/secondary-use?lang={{ $language }}">https://xpa.htki.de/secondary-use?lang={{ $language }}</a></p>
+        <p>{{ $english ? 'Read or listen to the secondary-use proposal in German and English:' : 'Den Vorschlag zur Sekundärnutzung auf Deutsch und Englisch lesen oder anhören:' }}<br><a href="{{ request()->getSchemeAndHttpHost() }}/secondary-use?lang={{ $language }}">{{ request()->getSchemeAndHttpHost() }}/secondary-use?lang={{ $language }}</a></p>
     </section>
     <section class="open-project" id="open-project" aria-labelledby="open-heading">
         <h2 id="open-heading">{{ $english ? 'xPA is an open project' : 'xPA ist ein offenes Projekt' }}</h2>

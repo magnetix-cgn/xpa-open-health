@@ -123,6 +123,8 @@
     <div>xPA Open Health · {{ $english ? 'Development status' : 'Entwicklungsstand' }}</div>
     <a href="https://htki.de/">https://htki.de/</a>
     <div>GitHub: <a href="https://github.com/magnetix-cgn/xpa-open-health" rel="noopener noreferrer">https://github.com/magnetix-cgn/xpa-open-health</a></div>
+    <div>{{ $english ? 'RFC Draft v0.1 · Review open' : 'RFC-Entwurf v0.1 · Review offen' }}: <a href="https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md" rel="noopener noreferrer">https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md</a></div>
+    <div>{{ $english ? 'Comments' : 'Kommentare' }}: <a href="https://github.com/magnetix-cgn/xpa-open-health/issues/7" rel="noopener noreferrer">https://github.com/magnetix-cgn/xpa-open-health/issues/7</a></div>
 </footer>
 </body>
 </html>

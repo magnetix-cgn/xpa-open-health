@@ -3,6 +3,12 @@
 Version 1.0 - 30 November 2026. Planning, not implementation acceptance.
 Primary host: https://xpa.htki.de/ . The Eventhacker hostname is an alias.
 
+Stage 1 now has a review draft, RFC-0001 v0.1 (1 December 2026):
+https://github.com/magnetix-cgn/xpa-open-health/blob/main/docs/rfcs/0001-stage-1-trusted-hosting.md
+Its proposed SSO-first, owner-only pilot replaces the email-link-first sequence
+below for stage 1. Other capabilities here remain longer-term proposals.
+Neither document is implementation or security acceptance.
+
 ## Existing implementation
 
 The Laravel application currently serves a bilingual public development page

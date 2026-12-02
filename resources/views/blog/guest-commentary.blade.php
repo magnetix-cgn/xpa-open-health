@@ -6,6 +6,7 @@
     <h1 id="article-title">{{ $article['title'] }}</h1>
     <p class="blog-meta">{{ $article['byline'] }}<br><time datetime="2026-12-02">{{ $english ? '2 December 2026' : '2. Dezember 2026' }}</time> · Version 1.0</p>
     <p class="lead">{{ $article['intro'] }}</p>
+    @include('partials.article-share', ['articleShareTitle' => $article['title'], 'articleSharePath' => $pagePath])
     <aside class="blog-summary" aria-labelledby="editorial-note-title">
         <h2 id="editorial-note-title">{{ $english ? 'Editorial note · Current development status' : 'Redaktioneller Hinweis · Aktueller Entwicklungsstand' }}</h2>
         <p>{{ $article['editorial_note'] }}</p>

@@ -98,3 +98,7 @@
         .blog-sources li { margin: 18px 0; }
         .blog-sources a { display: block; }
         @media(max-width:550px) { header { gap: 8px 12px; } header .brand { width: 100%; } .primary-nav { margin-left: 0; } header .language-switcher { margin-left: auto; } }
+
+        .epa-opt-out { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; border: 1px solid #8edbd2; border-radius: 10px; background: #8edbd2; color: #111b29; font-weight: 700; text-decoration: none; }
+        .epa-opt-out:hover { background: #b6f5ea; text-decoration: underline; }
+        @media(max-width:550px) { header .epa-opt-out { flex: 0 0 100%; } }

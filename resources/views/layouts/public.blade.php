@@ -35,6 +35,7 @@
         <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=en" lang="en" hreflang="en" aria-label="English" @if($english) aria-current="page" @endif>EN</a>
         <a href="{{ request()->getSchemeAndHttpHost() }}{{ $pagePath ?? '/' }}?lang=de" lang="de" hreflang="de" aria-label="Deutsch" @if(!$english) aria-current="page" @endif>DE</a>
     </nav>
+    <a class="epa-opt-out" href="/?lang={{ $language }}#epa-objection">Opt-Out ePA</a>
 </header>
 <main>
 @yield('content')

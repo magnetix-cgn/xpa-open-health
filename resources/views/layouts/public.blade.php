@@ -1,17 +1,40 @@
-@php($english = $language === 'en')
+@php
+    $english = $language === 'en';
+    $indexable = in_array('/'.ltrim(request()->path(), '/'), config('seo.public_paths'), true);
+    $seoTitle = $pageTitle ?? config('seo.title.'.$language);
+    $seoDescription = $description ?? config('seo.description.'.$language);
+    $canonical = 'https://xpa.htki.de'.($pagePath ?? '/').'?lang='.$language;
+    $structuredData = [
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            [
+                '@type' => 'WebSite', '@id' => 'https://xpa.htki.de/#website',
+                'url' => 'https://xpa.htki.de/', 'name' => 'xPA Open Health',
+                'alternateName' => ['xPA', 'XPA', 'X-Ray Papa Alpha'], 'inLanguage' => ['de', 'en'],
+            ],
+            [
+                '@type' => 'WebPage', '@id' => $canonical.'#webpage', 'url' => $canonical,
+                'name' => $seoTitle, 'description' => $seoDescription, 'inLanguage' => $language,
+                'isPartOf' => ['@id' => 'https://xpa.htki.de/#website'],
+            ],
+        ],
+    ];
+@endphp
 <!doctype html>
 <html lang="{{ $language }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex, nofollow">
-    <title>{{ $pageTitle ?? 'xPA Open Health' }}</title>
-    <meta name="description" content="{{ $description ?? ($english ? 'Your data is yours. Local, on your own server, or hosted by us - you choose. xPA Open Health is in development.' : 'Deine Daten gehören dir. Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. xPA Open Health ist in Entwicklung.') }}">
+    <meta name="robots" content="{{ $indexable ? 'index, follow, max-image-preview:large' : 'noindex, nofollow' }}">
+    <title>{{ $seoTitle }}</title>
+    <meta name="description" content="{{ $seoDescription }}">
     <meta property="og:type" content="{{ ($isArticle ?? isset($article)) ? 'article' : 'website' }}">
     <meta property="og:site_name" content="xPA Open Health">
     <meta property="og:url" content="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang={{ $language }}">
-    <meta property="og:title" content="{{ $pageTitle ?? ('xPA Open Health · '.($english ? 'Your data is yours.' : 'Deine Daten gehören dir.')) }}">
-    <meta property="og:description" content="{{ $description ?? ($english ? 'Local, on your own server, or hosted by us - you choose. xPA Open Health is in development.' : 'Lokal, auf deinem eigenen Server oder bei uns – du entscheidest. xPA Open Health ist in Entwicklung.') }}">
+    <meta property="og:title" content="{{ $seoTitle }}">
+    <meta property="og:description" content="{{ $seoDescription }}">
+    <meta property="og:locale" content="{{ $english ? 'en_US' : 'de_DE' }}">
+    <meta property="og:locale:alternate" content="{{ $english ? 'de_DE' : 'en_US' }}">
     <meta property="og:image" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
     <meta property="og:image:secure_url" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
     <meta property="og:image:type" content="image/png">
@@ -22,6 +45,12 @@
     <meta name="twitter:image" content="https://xpa.htki.de/assets/xpa-share-cce05fb24c956caf.png">
 
     <link rel="canonical" href="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang={{ $language }}">
+    @if($indexable)
+    <link rel="alternate" hreflang="de" href="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang=de">
+    <link rel="alternate" hreflang="en" href="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://xpa.htki.de{{ $pagePath ?? '/' }}?lang=de">
+    <script type="application/ld+json">{!! json_encode($structuredData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_THROW_ON_ERROR) !!}</script>
+    @endif
     <link rel="stylesheet" href="/assets/xpa.css?v={{ config('xpa.release') }}">
 </head>
 <body>

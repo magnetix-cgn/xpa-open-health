@@ -11,6 +11,10 @@ class ResponseHeaders
     public function handle(Request $request, Closure $next): Response
     {
         $response = $next($request);
+        $publicPath = in_array('/'.ltrim($request->path(), '/'), config('seo.public_paths'), true);
+        $indexable = $publicPath && in_array($request->method(), ['GET', 'HEAD'], true)
+            && $response->getStatusCode() === 200;
+        $response->headers->set('X-Robots-Tag', $indexable ? 'index, follow' : 'noindex, nofollow');
         $response->headers->set('Cache-Control', 'no-store');
         $response->headers->set('X-Content-Type-Options', 'nosniff');
         $response->headers->set('X-Frame-Options', 'DENY');

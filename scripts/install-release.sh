@@ -58,6 +58,7 @@ runuser -u www-data -- php artisan view:cache --no-ansi
 runuser -u www-data -- php scripts/check-app.php "$release"
 runuser -u www-data -- php scripts/check-public-content.php
 runuser -u www-data -- php scripts/check-newsletter.php
+runuser -u www-data -- php scripts/check-seo.php
 [[ -z "$(git status --porcelain)" ]] || { echo 'Unexpected source changes after release.' >&2; exit 1; }
 status=application-verified
 echo "XPA application verified: $release"

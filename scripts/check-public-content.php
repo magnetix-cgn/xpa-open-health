@@ -78,7 +78,7 @@ foreach (['de', 'en'] as $language) {
         $xpath = new DOMXPath($document);
         if ($response->getStatusCode() !== 200
             || $xpath->evaluate('string(/html/@lang)') !== $language
-            || str_contains($html, 'XPA')
+            || str_contains($xpath->evaluate('string(/html/body)'), 'XPA')
             || $response->headers->get('X-Frame-Options') !== 'DENY'
             || $response->headers->getCookies() !== []) {
             throw new RuntimeException('Public content response failed: '.$path.' '.$language);

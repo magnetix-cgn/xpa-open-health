@@ -16,6 +16,7 @@ COMPOSER_DISABLE_NETWORK=1 composer install --no-dev --no-scripts --no-plugins -
 php scripts/check-app.php
 php scripts/check-public-content.php
 php scripts/check-newsletter.php
+php scripts/check-seo.php
 [[ -z "$(find vendor -type l -print -quit)" ]] || { echo 'Dependency artifact must contain no symbolic links.' >&2; exit 1; }
 artifact=$(mktemp /tmp/xpa-vendor-XXXXXXXX.tar.gz)
 remote_artifact=''

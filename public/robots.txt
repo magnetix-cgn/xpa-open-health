@@ -1,10 +1,9 @@
-User-agent: facebookexternalhit
-User-agent: Facebot
-User-agent: WhatsApp
-Allow: /$
-Allow: /?lang=
-Allow: /assets/
-Disallow: /
-
 User-agent: *
-Disallow: /
+Disallow: /health
+Disallow: /newsletter
+Disallow: /login
+Disallow: /documents
+Disallow: /api/
+Allow: /
+
+Sitemap: https://xpa.htki.de/sitemap.xml

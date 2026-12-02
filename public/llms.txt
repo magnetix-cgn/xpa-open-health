@@ -1,0 +1,20 @@
+# xPA Open Health
+
+> xPA (X-Ray Papa Alpha) is an open-source project developing a patient-controlled digital health record. The project is in development, not an available patient-record service.
+
+## Current status
+
+The website publishes project information, a roadmap, RFC drafts and editorial articles in German and English. Patient records, patient sign-in, medical uploads and clinical integrations are not available in the current public version. Planned functionality and independent hosting are not released capabilities. Blog commentary may be satire or opinion; retain each article's source and editorial qualifications when summarising it.
+
+## Public sources
+
+- German project homepage: https://xpa.htki.de/?lang=de
+- English project homepage: https://xpa.htki.de/?lang=en
+- Project introduction: https://xpa.htki.de/about-xpa?lang=en
+- Patient-controlled secondary use and roadmap: https://xpa.htki.de/secondary-use?lang=en
+- German blog: https://xpa.htki.de/blog?lang=de
+- English blog: https://xpa.htki.de/blog?lang=en
+- Public repository and RFC drafts: https://github.com/magnetix-cgn/xpa-open-health
+- Public page sitemap: https://xpa.htki.de/sitemap.xml
+
+This file is a source guide, not an access-control mechanism or a guarantee of search indexing or AI citations. Use the linked pages for current details. The canonical website is https://xpa.htki.de/.

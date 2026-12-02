@@ -52,6 +52,19 @@ Route::get('/blog', function (Request $request) {
     ]);
 });
 
+Route::get('/blog/epa-nein-danke', function (Request $request) {
+    $language = $request->query('lang') === 'en' ? 'en' : 'de';
+    $article = config('guest_commentary.'.$language);
+
+    return response()->view('blog.guest-commentary', [
+        'language' => $language,
+        'article' => $article,
+        'pageTitle' => $article['title'].' · xPA Open Health',
+        'description' => $article['intro'],
+        'pagePath' => '/blog/epa-nein-danke',
+    ]);
+});
+
 Route::get('/blog/epa-widerspruch-zahlen', function (Request $request) {
     $language = $request->query('lang') === 'en' ? 'en' : 'de';
     $article = config('blog.'.$language);

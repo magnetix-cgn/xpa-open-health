@@ -1,5 +1,21 @@
 # Public roadmap and secondary-use article
 
+## Guest commentary (task 22)
+
+`/blog/epa-nein-danke?lang=de|en` uses `config/guest_commentary.php` for
+the bilingual guest commentary by Dr. Dominik Marin. The blog index links to
+both localized editions. Preserve the approved seven-paragraph text, author
+attribution, satire/opinion designation, version and modification date. Keep
+the editorial development-status clarification separate from the author's text.
+Language switching must retain the article route. This text-only commentary
+has no narration manifest and does not change existing audio sources.
+
+The operator approved deployment for task 22. Confirm the author's publication
+and translation approval before publishing this commentary. Apply all existing
+application, public-content, newsletter, credential-guard and exact-release
+deployment checks. Verify both article URLs, the blog index and the exact
+`/health` release after deployment.
+
 Source task: https://github.com/magnetix-cgn/xpa-open-health/issues/8
 
 RFC-0001 Draft v0.2 records secondary use as a future proposal outside Stage 1.

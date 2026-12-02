@@ -1,0 +1,23 @@
+Electronic patient records? No, thank you. The private cloud is the answer.
+
+A commentary by Dr. Dominik Marin · Satirical column
+
+A satirical scene about confidentiality, telemedicine and control over health data.
+
+Editorial note. Current development status.
+
+This guest commentary is satire and personal opinion. Its factual allegations have not been independently verified here. Statements about cloud security and medical practice software interfaces do not describe released features: xPA Open Health is in development. Patient records, patient sign-in, medical uploads and clinical integrations are unavailable in the current public development version.
+
+As I lay half asleep, Deutschlandfunk was still murmuring quietly in the background. Just as I was about to drift off, one sentence jolted me back to reality: “Medical practices can now be wiretapped without suspicion.” I thought I must have misheard, sat bolt upright in bed and instinctively reached for the phone. Now I was awake.
+
+A particularly clever employee of Germany’s domestic intelligence service picked up when I told him that I was not at all happy with this new normal of surveillance. I asked whether I was still acting within the law. He immediately reassured me: what I was protecting here was not the constitution at all, but simply my privacy. Phew. Relieved, I wished him a nice day and congratulated him on the new headquarters in Cologne, whereupon he hissed: censorship, straight from the top! Then he hung up. And that was when my next flash of inspiration came: the reactionary blockheads who want to turn back the clock are fighting telemedicine – yet in the United States it is already commonplace for a little screen displaying a doctor’s head somewhere in a distant country to roll down the corridor. That is precisely what the reactionaries cannot control – but turning back the wheel of time? Good luck with that!
+
+I felt like Muttis Heller as the next flash of inspiration struck me: “You’re a private patient, you think you’re something special, and you won’t give us your data? Then we’ll just take it.” Everything Palantir, everything into a cloud, and straight to the cops. At that moment I realised that resisting this absurd normality had become a duty.
+
+You go to the doctor because of the state – not to the state because of the doctor! If I had to tell the state why I needed it, it would probably end up asking whether I would rather talk to Palantir. But I go to the doctor because the state drives me to the doctor – and there I want things to stay between us. Opt out, folks!
+
+Fortunately, the team at xPA Open Health already has the answer: a private, secure and – if desired – high-security cloud. You decide what goes in and what you share. You are the sole owners of your data – as it should be. And interfaces to common medical practice software already exist – but of course only once you give your royal approval. That is how the future should work – and no other way.
+
+Remember: opt out of your ePA, Germany’s electronic patient record, preferably the day before yesterday rather than yesterday. And where to go now? Come to xPA Open Health! There you own your data and have full control – naturally under the highest IT security standards. Because the future means data sovereignty in your hands.
+
+As a doctor, I will do everything I can to expand my telemedicine activities globally, always maintaining confidentiality and avoiding unnecessary documentation. My goal is to give patients and clients full control over their data in the private cloud of xPA Open Health, on an equal footing. Next thing you know, cannabis will be illegal again. I think things are getting out of hand. See you again soon – and rave on!

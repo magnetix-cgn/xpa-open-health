@@ -1,0 +1,23 @@
+ePA – nein danke. Private Cloud ist die Lösung.
+
+Ein Kommentar von Dr. Dominik Marin · Satirische Kolumne
+
+Eine satirische Szene über Vertraulichkeit, Telemedizin und die Kontrolle über Gesundheitsdaten.
+
+Redaktioneller Hinweis. Aktueller Entwicklungsstand.
+
+Dieser Gastbeitrag ist Satire und persönliche Meinung. Seine tatsächlichen Behauptungen wurden hier nicht unabhängig überprüft. Die Aussagen über Cloud-Sicherheit und Praxissoftware-Schnittstellen beschreiben keine freigegebenen Funktionen: xPA Open Health befindet sich in Entwicklung. Patientenakten, Patientenanmeldung, medizinische Uploads und klinische Integrationen sind im aktuellen öffentlichen Entwicklungsstand nicht verfügbar.
+
+Während ich im Halbschlaf lag, plätscherte der Deutschlandfunk noch leise im Hintergrund. Doch in dem Moment, als ich fast wegdämmerte, riss mich ein Satz schlagartig zurück in die Realität: „Praxen dürfen jetzt ohne Verdacht abgehört werden.“ Ich dachte, ich höre nicht richtig, saß senkrecht im Bett und griff reflexartig zum Telefon. Jetzt war ich wach.
+
+Ein ausgesprochen cleverer Verfassungsschutz-Mitarbeiter nahm ab, als ich ihm mitteilte, dass mir diese neue Normalität des Abhörens gar nicht passt. Ich fragte, ob ich mich noch im legalen Rahmen bewege. Er beruhigte mich sofort: Ich wahre hier keineswegs die Verfassung, sondern schlicht die Privatsphäre. Puh, erleichtert wünschte ich noch einen schönen Tag und gratulierte zur neuen Zentrale in Köln, worauf er zischte: Zensur, kommt von ganz oben! Dann legte er auf. Und da dämmerte mir der nächste Geistesblitz: Die reaktionären Hohlbrote, die die Zeit zurückdrehen wollen, bekämpfen Telemedizin – dabei ist es in den USA schon Alltag, wenn ein kleiner Bildschirm mit einem Arztkopf aus irgendeinem fernen Land über den Flur rollt. Genau das können die Reaktionäre nicht kontrollieren – aber das Rad der Zeit zurückdrehen? Viel Glück damit!
+
+Da fühlte ich mich wie Muttis Heller, als der nächste Geistesblitz mein Bewusstsein traf: „Du bist Privatpatient, denkst, du seist was Besseres, und gibst uns deine Daten nicht? Dann holen wir sie uns einfach.“ Alles Palantir, alles in eine Cloud, und ab an die Bullen. In dem Moment wurde mir klar, dass der Widerstand gegen diese absurde Normalität zur Pflicht wurde.
+
+Man geht zum Arzt wegen des Staates – nicht zum Staat wegen des Arztes! Denn wenn ich dem Staat erzählen müsste, warum ich ihn brauche, würde er mich am Ende nur fragen, ob ich nicht doch lieber mit Palantir sprechen will. Aber ich gehe zum Arzt, weil der Staat mich zum Arzt bringt – und da will ich unter uns bleiben. Widerspruch einlegen, Leute!
+
+Zum Glück hat das Team von xPA Open Health längst die Lösung: eine private, sichere und – nach Wunsch – hochsichere Cloud. Ihr entscheidet, was reinkommt, und ihr entscheidet, was ihr teilt. Ihr seid die alleinigen Besitzer eurer Daten – so, wie es sein sollte. Und Schnittstellen zu gängiger Praxissoftware gibt es auch schon – aber natürlich erst, wenn ihr euer königliches Okay gebt. So läuft die Zukunft – nicht anders.
+
+Denkt daran: Widersprecht eurer ePA lieber vorgestern als gestern. Und wo jetzt hin? Kommt zu xPA Open Health! Dort habt ihr den Besitz über eure Daten und volle Kontrolle – natürlich unter höchsten IT-Sicherheitsstandards. Denn Zukunft bedeutet: Datenhoheit bei euch.
+
+Ich werde als Arzt alles dafür tun, meine telemedizinische Aktivität global auszubauen, dabei stets vertraulich, ohne unnötige Dokumentation. Mein Ziel ist es, dem Patienten bzw. Klienten auf Augenhöhe volle Kontrolle über seine Daten in der privaten Cloud von xPA Open Health zu geben. Am Ende wird noch Cannabis illegal. Ich glaube, es geht los. Bis bald mal wieder – und rave on!
